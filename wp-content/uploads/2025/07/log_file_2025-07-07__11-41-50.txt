@@ -1,0 +1,121 @@
+
+---Downloaded files---
+The import files for: turio were successfully downloaded!
+Initial max execution time = 90
+Files info:
+Site URL = https://uniqueafricaventures.com
+Data file = /home6/helloshi/uniqueafricaventures.com/wp-content/uploads/2025/07/demo-content-import-file_2025-07-07__11-41-50.xml
+Widget file = /home6/helloshi/uniqueafricaventures.com/wp-content/uploads/2025/07/demo-widgets-import-file_2025-07-07__11-41-50.json
+Customizer file = /home6/helloshi/uniqueafricaventures.com/wp-content/uploads/2025/07/demo-customizer-import-file_2025-07-07__11-41-50.dat
+Redux files:
+not defined!
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+---Importing widgets---
+Tour Package Single  : 
+
+Turio Popular Package - Popular Package - Imported
+Turio Tour Tags - All Tags - Imported
+
+Right Sidebar : 
+
+Block - No Title - Imported
+Turio Recent Post - Latest Posts - Imported
+Turio Tour Tags - All Tags - Imported
+Block - No Title - Imported
+
+Single Page : 
+
+Block - No Title - Imported
+Block - No Title - Imported
+
+Footer 1 : 
+
+Block - No Title - Imported
+Block - No Title - Imported
+Block - No Title - Imported
+Block - No Title - Imported
+Turio Social Link - Follow Us On :  - Imported
+
+Footer 2 : 
+
+Navigation Menu - Quick Links - Imported
+
+Footer 3 : 
+
+Navigation Menu - Tour Type - Imported
+
+Footer 4 : 
+
+Turio Contact Details - Contact Us - Imported
+
+
+
+---Importing customizer settings---
+Error: The customizer import file is not suitable for current theme. You can only import customizer settings for the same theme or a child theme.
+
+---ocdi/after_import---
+

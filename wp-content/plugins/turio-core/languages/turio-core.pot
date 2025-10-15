@@ -1,0 +1,4066 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#: elementor/widgets/class-contact-form-elementor-widget.php:70
+#: elementor/widgets/class-newsletter-one-elementor-widget.php:87
+#: elementor/widgets/class-tour-guides-one-elementor-widget.php:124
+#: elementor/widgets/class-tour-guides-one-elementor-widget.php:133
+#: elementor/widgets/class-tour-guides-three-elementor-widget.php:131
+#: elementor/widgets/class-tour-guides-three-elementor-widget.php:149
+#: elementor/widgets/class-tour-guides-two-elementor-widget.php:167
+#: elementor/widgets/class-tour-guides-two-elementor-widget.php:185
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2023-11-19 18:30+0600\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: admin/class-custom-post-type.php:52 admin/class-custom-post-type.php:53
+#: admin/class-custom-post-type.php:58 admin/class-custom-post-type.php:59
+msgid "Tour Package"
+msgstr ""
+
+#: admin/class-custom-post-type.php:56
+msgctxt "Post Type General Name"
+msgid "Tour Package"
+msgstr ""
+
+#: admin/class-custom-post-type.php:57
+msgctxt "Post Type Singular Name"
+msgid "Tour Package"
+msgstr ""
+
+#: admin/class-custom-post-type.php:60
+msgid "View Tour Package"
+msgstr ""
+
+#: admin/class-custom-post-type.php:61 admin/class-custom-post-type.php:62
+msgid "Add New Package"
+msgstr ""
+
+#: admin/class-custom-post-type.php:63
+msgid "Edit Tour Package"
+msgstr ""
+
+#: admin/class-custom-post-type.php:64
+msgid "Update Tour Package"
+msgstr ""
+
+#: admin/class-custom-post-type.php:65
+msgid "Search Tour Package"
+msgstr ""
+
+#: admin/class-custom-post-type.php:66 admin/class-custom-post-type.php:97
+#: admin/class-custom-post-type.php:143
+msgid "Not Found"
+msgstr ""
+
+#: admin/class-custom-post-type.php:67 admin/class-custom-post-type.php:98
+#: admin/class-custom-post-type.php:144
+msgid "Not found in Trash"
+msgstr ""
+
+#: admin/class-custom-post-type.php:87
+msgctxt "Post Type General Name"
+msgid "All Enquiries"
+msgstr ""
+
+#: admin/class-custom-post-type.php:88
+msgctxt "Post Type Singular Name"
+msgid "All Enquiries"
+msgstr ""
+
+#: admin/class-custom-post-type.php:89
+msgid "All Enquiries"
+msgstr ""
+
+#: admin/class-custom-post-type.php:90
+msgid "Enquiries"
+msgstr ""
+
+#: admin/class-custom-post-type.php:91
+msgid "View Enquiry"
+msgstr ""
+
+#: admin/class-custom-post-type.php:92 admin/class-custom-post-type.php:93
+msgid "Add New Enquiry"
+msgstr ""
+
+#: admin/class-custom-post-type.php:94
+msgid "Edit Enquiry"
+msgstr ""
+
+#: admin/class-custom-post-type.php:95
+msgid "Update Enquiry"
+msgstr ""
+
+#: admin/class-custom-post-type.php:96
+msgid "Search Enquiry"
+msgstr ""
+
+#: admin/class-custom-post-type.php:129 admin/class-custom-post-type.php:130
+#: admin/class-custom-post-type.php:136
+msgid "Review & Rating"
+msgstr ""
+
+#: admin/class-custom-post-type.php:133
+msgctxt "Post Type General Name"
+msgid "All Review & Rating"
+msgstr ""
+
+#: admin/class-custom-post-type.php:134
+msgctxt "Post Type Singular Name"
+msgid "All Review & Rating"
+msgstr ""
+
+#: admin/class-custom-post-type.php:135
+msgid "All Review & Rating"
+msgstr ""
+
+#: admin/class-custom-post-type.php:137
+msgid "View Review & Rating"
+msgstr ""
+
+#: admin/class-custom-post-type.php:138 admin/class-custom-post-type.php:139
+msgid "Add New Review & Rating"
+msgstr ""
+
+#: admin/class-custom-post-type.php:140
+msgid "Edit Review & Rating"
+msgstr ""
+
+#: admin/class-custom-post-type.php:141
+msgid "Update Review & Rating"
+msgstr ""
+
+#: admin/class-custom-post-type.php:142
+msgid "Search Review & Rating"
+msgstr ""
+
+#: admin/class-custom-post-type.php:191 admin/class-custom-post-type.php:192
+#: admin/class-custom-post-type.php:193
+#: elementor/widgets/class-destination-grid-elementor-widget.php:34
+#: elementor/widgets/class-destination-grid-elementor-widget.php:56
+#: elementor/widgets/class-destination-with-slider-one-elementor-widget.php:99
+#: elementor/widgets/class-destination-with-slider-one-elementor-widget.php:107
+#: elementor/widgets/class-destination-with-slider-two-elementor-widget.php:39
+#: elementor/widgets/class-destination-with-slider-two-elementor-widget.php:58
+#: elementor/widgets/class-featured-destination-elementor-widget.php:34
+#: elementor/widgets/class-featured-destination-elementor-widget.php:42
+#: elementor/widgets/class-search-elementor-widget.php:277
+#: elementor/widgets/class-slider-two-elementor-widget.php:748
+#: elementor/widgets/class-turio-package-by-destination-elementor-widget.php:126
+msgid "Destination"
+msgstr ""
+
+#: admin/class-custom-post-type.php:194
+msgid "All Destination"
+msgstr ""
+
+#: admin/class-custom-post-type.php:195
+msgid "Add New Destination"
+msgstr ""
+
+#: admin/class-custom-post-type.php:215 admin/class-custom-post-type.php:216
+#: admin/class-custom-post-type.php:217
+#: elementor/widgets/class-search-elementor-widget.php:312
+#: elementor/widgets/class-slider-two-elementor-widget.php:783
+msgid "Travel Type"
+msgstr ""
+
+#: admin/class-custom-post-type.php:218
+msgid "All Travel Type"
+msgstr ""
+
+#: admin/class-custom-post-type.php:219
+msgid "Add New Travel Type"
+msgstr ""
+
+#: admin/class-custom-post-type.php:239 admin/class-custom-post-type.php:240
+#: admin/class-custom-post-type.php:241
+msgid "Tags"
+msgstr ""
+
+#: admin/class-custom-post-type.php:242
+msgid "All Tags"
+msgstr ""
+
+#: admin/class-custom-post-type.php:243
+msgid "Add New Tags"
+msgstr ""
+
+#: demo-data-import/demo-importer.php:16
+msgid ""
+"Import process may take 3-5 minutes, please be patient. It's really based on "
+"your network speed."
+msgstr ""
+
+#: elementor/class-elementor-widget-init.php:56
+msgid "Turio Widgets"
+msgstr ""
+
+#: elementor/class-elementor-widget-init.php:136
+msgid "Boxicons"
+msgstr ""
+
+#: elementor/widgets/class-blog-one-elementor-widget.php:21
+msgid "TX Blog Style One"
+msgstr ""
+
+#: elementor/widgets/class-blog-one-elementor-widget.php:40
+#: elementor/widgets/class-blog-three-elementor-widget.php:40
+#: elementor/widgets/class-button-elementor-widget.php:34
+#: elementor/widgets/class-card-carousel-elementor-widget.php:34
+#: elementor/widgets/class-contact-details-elementor-widget.php:37
+#: elementor/widgets/class-contact-form-elementor-widget.php:36
+#: elementor/widgets/class-heading-elementor-widget.php:34
+#: elementor/widgets/class-hotspot-elementor-widget.php:38
+#: elementor/widgets/class-offer-tour-package-elementor-widget.php:40
+#: elementor/widgets/class-package-by-discount-elementor-widget.php:40
+#: elementor/widgets/class-popular-tour-package-elementor-widget.php:40
+#: elementor/widgets/class-search-elementor-widget.php:38
+#: elementor/widgets/class-slider-four-elementor-widget.php:41
+#: elementor/widgets/class-slider-one-elementor-widget.php:41
+#: elementor/widgets/class-slider-three-elementor-widget.php:41
+#: elementor/widgets/class-slider-two-elementor-widget.php:41
+#: elementor/widgets/class-testimonial-one-elementor-widget.php:103
+#: elementor/widgets/class-testimonial-one-elementor-widget.php:214
+#: elementor/widgets/class-testimonial-three-elementor-widget.php:79
+#: elementor/widgets/class-testimonial-two-elementor-widget.php:147
+#: elementor/widgets/class-tour-guides-one-elementor-widget.php:34
+#: elementor/widgets/class-tour-guides-three-elementor-widget.php:41
+#: elementor/widgets/class-tour-guides-two-elementor-widget.php:41
+#: elementor/widgets/class-turio-package-by-destination-elementor-widget.php:41
+#: elementor/widgets/class-turio-single-package-elementor-widget.php:40
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:40
+msgid "General"
+msgstr ""
+
+#: elementor/widgets/class-blog-one-elementor-widget.php:46
+#: elementor/widgets/class-blog-three-elementor-widget.php:46
+#: elementor/widgets/class-destination-grid-elementor-widget.php:41
+#: elementor/widgets/class-offer-tour-package-elementor-widget.php:58
+#: elementor/widgets/class-package-by-discount-elementor-widget.php:46
+#: elementor/widgets/class-popular-tour-package-elementor-widget.php:58
+#: elementor/widgets/class-tour-guides-one-elementor-widget.php:40
+#: elementor/widgets/class-tour-guides-three-elementor-widget.php:48
+#: elementor/widgets/class-tour-guides-two-elementor-widget.php:48
+#: elementor/widgets/class-turio-package-by-destination-elementor-widget.php:61
+#: elementor/widgets/class-turio-single-package-elementor-widget.php:47
+msgid "Select Column"
+msgstr ""
+
+#: elementor/widgets/class-blog-one-elementor-widget.php:49
+#: elementor/widgets/class-blog-three-elementor-widget.php:49
+#: elementor/widgets/class-destination-grid-elementor-widget.php:44
+#: elementor/widgets/class-offer-tour-package-elementor-widget.php:61
+#: elementor/widgets/class-package-by-discount-elementor-widget.php:49
+#: elementor/widgets/class-popular-tour-package-elementor-widget.php:61
+#: elementor/widgets/class-tour-guides-one-elementor-widget.php:43
+#: elementor/widgets/class-tour-guides-three-elementor-widget.php:51
+#: elementor/widgets/class-tour-guides-two-elementor-widget.php:51
+#: elementor/widgets/class-turio-package-by-destination-elementor-widget.php:64
+#: elementor/widgets/class-turio-single-package-elementor-widget.php:50
+msgid "2"
+msgstr ""
+
+#: elementor/widgets/class-blog-one-elementor-widget.php:50
+#: elementor/widgets/class-blog-three-elementor-widget.php:50
+#: elementor/widgets/class-destination-grid-elementor-widget.php:45
+#: elementor/widgets/class-offer-tour-package-elementor-widget.php:62
+#: elementor/widgets/class-package-by-discount-elementor-widget.php:50
+#: elementor/widgets/class-popular-tour-package-elementor-widget.php:62
+#: elementor/widgets/class-tour-guides-one-elementor-widget.php:44
+#: elementor/widgets/class-tour-guides-three-elementor-widget.php:52
+#: elementor/widgets/class-tour-guides-two-elementor-widget.php:52
+#: elementor/widgets/class-turio-package-by-destination-elementor-widget.php:65
+#: elementor/widgets/class-turio-single-package-elementor-widget.php:51
+msgid "3"
+msgstr ""
+
+#: elementor/widgets/class-blog-one-elementor-widget.php:51
+#: elementor/widgets/class-blog-three-elementor-widget.php:51
+#: elementor/widgets/class-destination-grid-elementor-widget.php:46
+#: elementor/widgets/class-offer-tour-package-elementor-widget.php:63
+#: elementor/widgets/class-package-by-discount-elementor-widget.php:51
+#: elementor/widgets/class-popular-tour-package-elementor-widget.php:63
+#: elementor/widgets/class-tour-guides-one-elementor-widget.php:45
+#: elementor/widgets/class-tour-guides-three-elementor-widget.php:53
+#: elementor/widgets/class-tour-guides-two-elementor-widget.php:53
+#: elementor/widgets/class-turio-package-by-destination-elementor-widget.php:66
+#: elementor/widgets/class-turio-single-package-elementor-widget.php:52
+msgid "4"
+msgstr ""
+
+#: elementor/widgets/class-blog-one-elementor-widget.php:59
+msgid "Pagination"
+msgstr ""
+
+#: elementor/widgets/class-blog-one-elementor-widget.php:61
+#: elementor/widgets/class-blog-one-elementor-widget.php:72
+#: elementor/widgets/class-blog-one-elementor-widget.php:84
+#: elementor/widgets/class-blog-three-elementor-widget.php:61
+#: elementor/widgets/class-blog-three-elementor-widget.php:73
+#: elementor/widgets/class-destination-with-slider-one-elementor-widget.php:44
+#: elementor/widgets/class-destination-with-slider-one-elementor-widget.php:55
+#: elementor/widgets/class-destination-with-slider-one-elementor-widget.php:67
+#: elementor/widgets/class-destination-with-slider-two-elementor-widget.php:48
+#: elementor/widgets/class-offer-tour-package-elementor-widget.php:73
+#: elementor/widgets/class-offer-tour-package-elementor-widget.php:84
+#: elementor/widgets/class-offer-tour-package-elementor-widget.php:98
+#: elementor/widgets/class-package-by-discount-elementor-widget.php:61
+#: elementor/widgets/class-package-by-discount-elementor-widget.php:72
+#: elementor/widgets/class-package-by-discount-elementor-widget.php:86
+#: elementor/widgets/class-popular-tour-package-elementor-widget.php:73
+#: elementor/widgets/class-popular-tour-package-elementor-widget.php:84
+#: elementor/widgets/class-popular-tour-package-elementor-widget.php:98
+#: elementor/widgets/class-slider-four-elementor-widget.php:62
+#: elementor/widgets/class-slider-four-elementor-widget.php:76
+#: elementor/widgets/class-slider-four-elementor-widget.php:90
+#: elementor/widgets/class-slider-four-elementor-widget.php:104
+#: elementor/widgets/class-slider-four-elementor-widget.php:118
+#: elementor/widgets/class-slider-one-elementor-widget.php:62
+#: elementor/widgets/class-slider-three-elementor-widget.php:62
+#: elementor/widgets/class-slider-three-elementor-widget.php:76
+#: elementor/widgets/class-slider-two-elementor-widget.php:49
+#: elementor/widgets/class-slider-two-elementor-widget.php:60
+#: elementor/widgets/class-slider-two-elementor-widget.php:72
+#: elementor/widgets/class-testimonial-one-elementor-widget.php:45
+#: elementor/widgets/class-testimonial-one-elementor-widget.php:56
+#: elementor/widgets/class-testimonial-one-elementor-widget.php:68
+#: elementor/widgets/class-testimonial-one-elementor-widget.php:112
+#: elementor/widgets/class-testimonial-three-elementor-widget.php:44
+#: elementor/widgets/class-testimonial-three-elementor-widget.php:55
+#: elementor/widgets/class-testimonial-two-elementor-widget.php:44
+#: elementor/widgets/class-testimonial-two-elementor-widget.php:55
+#: elementor/widgets/class-testimonial-two-elementor-widget.php:102
+#: elementor/widgets/class-testimonial-two-elementor-widget.php:113
+#: elementor/widgets/class-tour-guides-two-elementor-widget.php:63
+#: elementor/widgets/class-turio-package-by-destination-elementor-widget.php:77
+#: elementor/widgets/class-turio-package-by-destination-elementor-widget.php:88
+#: elementor/widgets/class-turio-package-by-destination-elementor-widget.php:102
+#: elementor/widgets/class-turio-single-package-elementor-widget.php:62
+#: elementor/widgets/class-turio-single-package-elementor-widget.php:73
+#: elementor/widgets/class-turio-single-package-elementor-widget.php:87
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:97
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:108
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:120
+msgid "Enable"
+msgstr ""
+
+#: elementor/widgets/class-blog-one-elementor-widget.php:62
+#: elementor/widgets/class-blog-one-elementor-widget.php:73
+#: elementor/widgets/class-blog-one-elementor-widget.php:85
+#: elementor/widgets/class-blog-three-elementor-widget.php:62
+#: elementor/widgets/class-blog-three-elementor-widget.php:74
+#: elementor/widgets/class-destination-with-slider-one-elementor-widget.php:45
+#: elementor/widgets/class-destination-with-slider-one-elementor-widget.php:56
+#: elementor/widgets/class-destination-with-slider-one-elementor-widget.php:68
+#: elementor/widgets/class-destination-with-slider-two-elementor-widget.php:49
+#: elementor/widgets/class-offer-tour-package-elementor-widget.php:74
+#: elementor/widgets/class-offer-tour-package-elementor-widget.php:85
+#: elementor/widgets/class-offer-tour-package-elementor-widget.php:99
+#: elementor/widgets/class-package-by-discount-elementor-widget.php:62
+#: elementor/widgets/class-package-by-discount-elementor-widget.php:73
+#: elementor/widgets/class-package-by-discount-elementor-widget.php:87
+#: elementor/widgets/class-popular-tour-package-elementor-widget.php:74
+#: elementor/widgets/class-popular-tour-package-elementor-widget.php:85
+#: elementor/widgets/class-popular-tour-package-elementor-widget.php:99
+#: elementor/widgets/class-slider-four-elementor-widget.php:63
+#: elementor/widgets/class-slider-four-elementor-widget.php:77
+#: elementor/widgets/class-slider-four-elementor-widget.php:91
+#: elementor/widgets/class-slider-four-elementor-widget.php:105
+#: elementor/widgets/class-slider-four-elementor-widget.php:119
+#: elementor/widgets/class-slider-one-elementor-widget.php:63
+#: elementor/widgets/class-slider-three-elementor-widget.php:63
+#: elementor/widgets/class-slider-three-elementor-widget.php:77
+#: elementor/widgets/class-slider-two-elementor-widget.php:50
+#: elementor/widgets/class-slider-two-elementor-widget.php:61
+#: elementor/widgets/class-slider-two-elementor-widget.php:73
+#: elementor/widgets/class-testimonial-one-elementor-widget.php:46
+#: elementor/widgets/class-testimonial-one-elementor-widget.php:57
+#: elementor/widgets/class-testimonial-one-elementor-widget.php:69
+#: elementor/widgets/class-testimonial-one-elementor-widget.php:113
+#: elementor/widgets/class-testimonial-three-elementor-widget.php:45
+#: elementor/widgets/class-testimonial-three-elementor-widget.php:56
+#: elementor/widgets/class-testimonial-two-elementor-widget.php:45
+#: elementor/widgets/class-testimonial-two-elementor-widget.php:56
+#: elementor/widgets/class-testimonial-two-elementor-widget.php:103
+#: elementor/widgets/class-testimonial-two-elementor-widget.php:114
+#: elementor/widgets/class-tour-guides-two-elementor-widget.php:64
+#: elementor/widgets/class-turio-package-by-destination-elementor-widget.php:78
+#: elementor/widgets/class-turio-package-by-destination-elementor-widget.php:89
+#: elementor/widgets/class-turio-package-by-destination-elementor-widget.php:103
+#: elementor/widgets/class-turio-single-package-elementor-widget.php:63
+#: elementor/widgets/class-turio-single-package-elementor-widget.php:74
+#: elementor/widgets/class-turio-single-package-elementor-widget.php:88
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:98
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:109
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:121
+msgid "Disable"
+msgstr ""
+
+#: elementor/widgets/class-blog-one-elementor-widget.php:70
+#: elementor/widgets/class-blog-three-elementor-widget.php:59
+msgid "Show Date"
+msgstr ""
+
+#: elementor/widgets/class-blog-one-elementor-widget.php:82
+msgid "Show Icon (Author & Comment)"
+msgstr ""
+
+#: elementor/widgets/class-blog-one-elementor-widget.php:94
+#: elementor/widgets/class-blog-three-elementor-widget.php:83
+#: elementor/widgets/class-blog-two-elementor-widget.php:66
+msgid "Posts Per Page"
+msgstr ""
+
+#: elementor/widgets/class-blog-one-elementor-widget.php:103
+#: elementor/widgets/class-blog-three-elementor-widget.php:92
+#: elementor/widgets/class-blog-two-elementor-widget.php:75
+#: elementor/widgets/class-destination-grid-elementor-widget.php:67
+#: elementor/widgets/class-destination-with-slider-one-elementor-widget.php:118
+#: elementor/widgets/class-destination-with-slider-two-elementor-widget.php:69
+#: elementor/widgets/class-featured-destination-elementor-widget.php:53
+#: elementor/widgets/class-offer-tour-package-elementor-widget.php:151
+#: elementor/widgets/class-package-by-discount-elementor-widget.php:139
+#: elementor/widgets/class-popular-tour-package-elementor-widget.php:140
+#: elementor/widgets/class-turio-package-by-destination-elementor-widget.php:147
+#: elementor/widgets/class-turio-single-package-elementor-widget.php:117
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:166
+msgid "Order By"
+msgstr ""
+
+#: elementor/widgets/class-blog-one-elementor-widget.php:107
+#: elementor/widgets/class-blog-three-elementor-widget.php:96
+#: elementor/widgets/class-blog-two-elementor-widget.php:79
+#: elementor/widgets/class-offer-tour-package-elementor-widget.php:155
+#: elementor/widgets/class-package-by-discount-elementor-widget.php:143
+#: elementor/widgets/class-popular-tour-package-elementor-widget.php:144
+#: elementor/widgets/class-turio-package-by-destination-elementor-widget.php:151
+#: elementor/widgets/class-turio-single-package-elementor-widget.php:121
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:170
+msgid "Post Id"
+msgstr ""
+
+#: elementor/widgets/class-blog-one-elementor-widget.php:108
+#: elementor/widgets/class-blog-three-elementor-widget.php:97
+#: elementor/widgets/class-blog-two-elementor-widget.php:80
+#: elementor/widgets/class-offer-tour-package-elementor-widget.php:156
+#: elementor/widgets/class-package-by-discount-elementor-widget.php:144
+#: elementor/widgets/class-popular-tour-package-elementor-widget.php:145
+#: elementor/widgets/class-turio-package-by-destination-elementor-widget.php:152
+#: elementor/widgets/class-turio-single-package-elementor-widget.php:122
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:171
+msgid "Post Author"
+msgstr ""
+
+#: elementor/widgets/class-blog-one-elementor-widget.php:109
+#: elementor/widgets/class-blog-one-elementor-widget.php:252
+#: elementor/widgets/class-blog-three-elementor-widget.php:98
+#: elementor/widgets/class-blog-three-elementor-widget.php:263
+#: elementor/widgets/class-blog-two-elementor-widget.php:81
+#: elementor/widgets/class-blog-two-elementor-widget.php:166
+#: elementor/widgets/class-contact-details-elementor-widget.php:69
+#: elementor/widgets/class-contact-details-elementor-widget.php:142
+#: elementor/widgets/class-contact-form-elementor-widget.php:44
+#: elementor/widgets/class-faq-elementor-widget.php:34
+#: elementor/widgets/class-faq-elementor-widget.php:41
+#: elementor/widgets/class-gallery-elementor-widget.php:46
+#: elementor/widgets/class-gallery-elementor-widget.php:48
+#: elementor/widgets/class-newsletter-one-elementor-widget.php:39
+#: elementor/widgets/class-newsletter-one-elementor-widget.php:46
+#: elementor/widgets/class-newsletter-one-elementor-widget.php:187
+#: elementor/widgets/class-newsletter-two-elementor-widget.php:40
+#: elementor/widgets/class-newsletter-two-elementor-widget.php:130
+#: elementor/widgets/class-offer-tour-package-elementor-widget.php:157
+#: elementor/widgets/class-offer-tour-package-elementor-widget.php:366
+#: elementor/widgets/class-package-by-discount-elementor-widget.php:145
+#: elementor/widgets/class-popular-tour-package-elementor-widget.php:146
+#: elementor/widgets/class-popular-tour-package-elementor-widget.php:210
+#: elementor/widgets/class-slider-two-elementor-widget.php:94
+#: elementor/widgets/class-slider-two-elementor-widget.php:305
+#: elementor/widgets/class-testimonial-three-elementor-widget.php:65
+#: elementor/widgets/class-testimonial-three-elementor-widget.php:252
+#: elementor/widgets/class-testimonial-two-elementor-widget.php:123
+#: elementor/widgets/class-testimonial-two-elementor-widget.php:330
+#: elementor/widgets/class-turio-package-by-destination-elementor-widget.php:153
+#: elementor/widgets/class-turio-package-by-destination-elementor-widget.php:288
+#: elementor/widgets/class-turio-single-package-elementor-widget.php:123
+#: elementor/widgets/class-turio-single-package-elementor-widget.php:245
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:172
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:377
+msgid "Title"
+msgstr ""
+
+#: elementor/widgets/class-blog-one-elementor-widget.php:110
+#: elementor/widgets/class-blog-one-elementor-widget.php:164
+#: elementor/widgets/class-blog-three-elementor-widget.php:99
+#: elementor/widgets/class-blog-three-elementor-widget.php:165
+#: elementor/widgets/class-blog-two-elementor-widget.php:82
+#: elementor/widgets/class-offer-tour-package-elementor-widget.php:158
+#: elementor/widgets/class-package-by-discount-elementor-widget.php:146
+#: elementor/widgets/class-popular-tour-package-elementor-widget.php:147
+#: elementor/widgets/class-turio-package-by-destination-elementor-widget.php:154
+#: elementor/widgets/class-turio-single-package-elementor-widget.php:124
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:173
+msgid "Date"
+msgstr ""
+
+#: elementor/widgets/class-blog-one-elementor-widget.php:111
+#: elementor/widgets/class-blog-three-elementor-widget.php:100
+#: elementor/widgets/class-blog-two-elementor-widget.php:83
+#: elementor/widgets/class-offer-tour-package-elementor-widget.php:159
+#: elementor/widgets/class-package-by-discount-elementor-widget.php:147
+#: elementor/widgets/class-popular-tour-package-elementor-widget.php:148
+#: elementor/widgets/class-turio-package-by-destination-elementor-widget.php:155
+#: elementor/widgets/class-turio-single-package-elementor-widget.php:125
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:174
+msgid "Random"
+msgstr ""
+
+#: elementor/widgets/class-blog-one-elementor-widget.php:112
+#: elementor/widgets/class-blog-three-elementor-widget.php:101
+#: elementor/widgets/class-blog-two-elementor-widget.php:84
+#: elementor/widgets/class-offer-tour-package-elementor-widget.php:160
+#: elementor/widgets/class-package-by-discount-elementor-widget.php:148
+#: elementor/widgets/class-popular-tour-package-elementor-widget.php:149
+#: elementor/widgets/class-turio-package-by-destination-elementor-widget.php:156
+#: elementor/widgets/class-turio-single-package-elementor-widget.php:126
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:175
+msgid "Menu Order"
+msgstr ""
+
+#: elementor/widgets/class-blog-one-elementor-widget.php:119
+#: elementor/widgets/class-blog-three-elementor-widget.php:108
+#: elementor/widgets/class-blog-two-elementor-widget.php:91
+#: elementor/widgets/class-destination-grid-elementor-widget.php:81
+#: elementor/widgets/class-destination-with-slider-one-elementor-widget.php:132
+#: elementor/widgets/class-destination-with-slider-two-elementor-widget.php:83
+#: elementor/widgets/class-featured-destination-elementor-widget.php:67
+#: elementor/widgets/class-offer-tour-package-elementor-widget.php:169
+#: elementor/widgets/class-package-by-discount-elementor-widget.php:157
+#: elementor/widgets/class-popular-tour-package-elementor-widget.php:158
+#: elementor/widgets/class-turio-package-by-destination-elementor-widget.php:163
+#: elementor/widgets/class-turio-single-package-elementor-widget.php:143
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:184
+msgid "Order"
+msgstr ""
+
+#: elementor/widgets/class-blog-one-elementor-widget.php:122
+#: elementor/widgets/class-blog-three-elementor-widget.php:111
+#: elementor/widgets/class-blog-two-elementor-widget.php:94
+#: elementor/widgets/class-destination-grid-elementor-widget.php:84
+#: elementor/widgets/class-destination-with-slider-one-elementor-widget.php:135
+#: elementor/widgets/class-destination-with-slider-two-elementor-widget.php:86
+#: elementor/widgets/class-featured-destination-elementor-widget.php:70
+#: elementor/widgets/class-offer-tour-package-elementor-widget.php:172
+#: elementor/widgets/class-package-by-discount-elementor-widget.php:160
+#: elementor/widgets/class-popular-tour-package-elementor-widget.php:161
+#: elementor/widgets/class-turio-package-by-destination-elementor-widget.php:166
+#: elementor/widgets/class-turio-single-package-elementor-widget.php:146
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:187
+msgid "Ascending"
+msgstr ""
+
+#: elementor/widgets/class-blog-one-elementor-widget.php:123
+#: elementor/widgets/class-blog-three-elementor-widget.php:112
+#: elementor/widgets/class-blog-two-elementor-widget.php:95
+#: elementor/widgets/class-destination-grid-elementor-widget.php:85
+#: elementor/widgets/class-destination-with-slider-one-elementor-widget.php:136
+#: elementor/widgets/class-destination-with-slider-two-elementor-widget.php:87
+#: elementor/widgets/class-featured-destination-elementor-widget.php:71
+#: elementor/widgets/class-offer-tour-package-elementor-widget.php:173
+#: elementor/widgets/class-package-by-discount-elementor-widget.php:161
+#: elementor/widgets/class-popular-tour-package-elementor-widget.php:162
+#: elementor/widgets/class-turio-package-by-destination-elementor-widget.php:167
+#: elementor/widgets/class-turio-single-package-elementor-widget.php:147
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:188
+msgid "Descending"
+msgstr ""
+
+#: elementor/widgets/class-blog-one-elementor-widget.php:134
+#: elementor/widgets/class-blog-three-elementor-widget.php:124
+#: elementor/widgets/class-destination-grid-elementor-widget.php:104
+#: elementor/widgets/class-destination-with-slider-one-elementor-widget.php:155
+#: elementor/widgets/class-destination-with-slider-two-elementor-widget.php:106
+#: elementor/widgets/class-offer-tour-package-elementor-widget.php:334
+#: elementor/widgets/class-package-by-discount-elementor-widget.php:316
+#: elementor/widgets/class-popular-tour-package-elementor-widget.php:178
+#: elementor/widgets/class-testimonial-one-elementor-widget.php:366
+#: elementor/widgets/class-testimonial-three-elementor-widget.php:211
+#: elementor/widgets/class-testimonial-two-elementor-widget.php:289
+#: elementor/widgets/class-tour-guides-three-elementor-widget.php:183
+#: elementor/widgets/class-tour-guides-two-elementor-widget.php:219
+#: elementor/widgets/class-turio-package-by-destination-elementor-widget.php:181
+#: elementor/widgets/class-turio-single-package-elementor-widget.php:159
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:237
+msgid "Box Setting"
+msgstr ""
+
+#: elementor/widgets/class-blog-one-elementor-widget.php:141
+#: elementor/widgets/class-blog-one-elementor-widget.php:194
+#: elementor/widgets/class-blog-three-elementor-widget.php:131
+#: elementor/widgets/class-blog-three-elementor-widget.php:195
+#: elementor/widgets/class-button-elementor-widget.php:149
+#: elementor/widgets/class-button-elementor-widget.php:213
+#: elementor/widgets/class-newsletter-one-elementor-widget.php:511
+#: elementor/widgets/class-newsletter-two-elementor-widget.php:338
+#: elementor/widgets/class-newsletter-two-elementor-widget.php:402
+#: elementor/widgets/class-offer-tour-package-elementor-widget.php:268
+#: elementor/widgets/class-offer-tour-package-elementor-widget.php:313
+#: elementor/widgets/class-offer-tour-package-elementor-widget.php:458
+#: elementor/widgets/class-offer-tour-package-elementor-widget.php:562
+#: elementor/widgets/class-offer-tour-package-elementor-widget.php:626
+#: elementor/widgets/class-package-by-discount-elementor-widget.php:254
+#: elementor/widgets/class-package-by-discount-elementor-widget.php:296
+#: elementor/widgets/class-package-by-discount-elementor-widget.php:476
+#: elementor/widgets/class-package-by-discount-elementor-widget.php:540
+#: elementor/widgets/class-popular-tour-package-elementor-widget.php:294
+#: elementor/widgets/class-popular-tour-package-elementor-widget.php:419
+#: elementor/widgets/class-popular-tour-package-elementor-widget.php:483
+#: elementor/widgets/class-search-elementor-widget.php:110
+#: elementor/widgets/class-search-elementor-widget.php:174
+#: elementor/widgets/class-slider-four-elementor-widget.php:504
+#: elementor/widgets/class-slider-four-elementor-widget.php:610
+#: elementor/widgets/class-slider-four-elementor-widget.php:674
+#: elementor/widgets/class-slider-one-elementor-widget.php:515
+#: elementor/widgets/class-slider-one-elementor-widget.php:582
+#: elementor/widgets/class-slider-three-elementor-widget.php:633
+#: elementor/widgets/class-slider-three-elementor-widget.php:739
+#: elementor/widgets/class-slider-three-elementor-widget.php:803
+#: elementor/widgets/class-slider-two-elementor-widget.php:528
+#: elementor/widgets/class-slider-two-elementor-widget.php:603
+#: elementor/widgets/class-testimonial-one-elementor-widget.php:328
+#: elementor/widgets/class-testimonial-one-elementor-widget.php:374
+#: elementor/widgets/class-testimonial-three-elementor-widget.php:219
+#: elementor/widgets/class-testimonial-two-elementor-widget.php:297
+#: elementor/widgets/class-testimonial-two-elementor-widget.php:514
+#: elementor/widgets/class-tour-guides-three-elementor-widget.php:190
+#: elementor/widgets/class-tour-guides-two-elementor-widget.php:226
+#: elementor/widgets/class-tour-guides-two-elementor-widget.php:387
+#: elementor/widgets/class-tour-guides-two-elementor-widget.php:425
+#: elementor/widgets/class-turio-package-by-destination-elementor-widget.php:243
+#: elementor/widgets/class-turio-package-by-destination-elementor-widget.php:500
+#: elementor/widgets/class-turio-package-by-destination-elementor-widget.php:564
+#: elementor/widgets/class-turio-package-by-destination-elementor-widget.php:684
+#: elementor/widgets/class-turio-single-package-elementor-widget.php:380
+#: elementor/widgets/class-turio-single-package-elementor-widget.php:444
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:460
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:582
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:646
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:781
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:861
+msgid "Background Color"
+msgstr ""
+
+#: elementor/widgets/class-blog-one-elementor-widget.php:152
+#: elementor/widgets/class-blog-three-elementor-widget.php:153
+#: elementor/widgets/class-destination-grid-elementor-widget.php:123
+#: elementor/widgets/class-newsletter-one-elementor-widget.php:533
+#: elementor/widgets/class-offer-tour-package-elementor-widget.php:354
+#: elementor/widgets/class-package-by-discount-elementor-widget.php:335
+#: elementor/widgets/class-popular-tour-package-elementor-widget.php:198
+#: elementor/widgets/class-testimonial-one-elementor-widget.php:416
+#: elementor/widgets/class-testimonial-three-elementor-widget.php:242
+#: elementor/widgets/class-testimonial-two-elementor-widget.php:320
+#: elementor/widgets/class-tour-guides-three-elementor-widget.php:211
+#: elementor/widgets/class-tour-guides-two-elementor-widget.php:247
+#: elementor/widgets/class-turio-package-by-destination-elementor-widget.php:201
+#: elementor/widgets/class-turio-single-package-elementor-widget.php:178
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:257
+msgid "Box Shadow"
+msgstr ""
+
+#: elementor/widgets/class-blog-one-elementor-widget.php:175
+#: elementor/widgets/class-blog-one-elementor-widget.php:260
+#: elementor/widgets/class-blog-one-elementor-widget.php:327
+#: elementor/widgets/class-blog-one-elementor-widget.php:348
+#: elementor/widgets/class-blog-one-elementor-widget.php:381
+#: elementor/widgets/class-blog-three-elementor-widget.php:176
+#: elementor/widgets/class-blog-three-elementor-widget.php:271
+#: elementor/widgets/class-blog-three-elementor-widget.php:338
+#: elementor/widgets/class-blog-three-elementor-widget.php:358
+#: elementor/widgets/class-blog-three-elementor-widget.php:391
+#: elementor/widgets/class-blog-two-elementor-widget.php:129
+#: elementor/widgets/class-blog-two-elementor-widget.php:185
+#: elementor/widgets/class-blog-two-elementor-widget.php:219
+#: elementor/widgets/class-blog-two-elementor-widget.php:246
+#: elementor/widgets/class-button-elementor-widget.php:137
+#: elementor/widgets/class-card-carousel-elementor-widget.php:139
+#: elementor/widgets/class-contact-details-elementor-widget.php:149
+#: elementor/widgets/class-contact-details-elementor-widget.php:180
+#: elementor/widgets/class-contact-details-elementor-widget.php:211
+#: elementor/widgets/class-destination-grid-elementor-widget.php:140
+#: elementor/widgets/class-destination-grid-elementor-widget.php:179
+#: elementor/widgets/class-destination-with-slider-one-elementor-widget.php:186
+#: elementor/widgets/class-destination-with-slider-one-elementor-widget.php:240
+#: elementor/widgets/class-destination-with-slider-one-elementor-widget.php:326
+#: elementor/widgets/class-destination-with-slider-one-elementor-widget.php:354
+#: elementor/widgets/class-destination-with-slider-two-elementor-widget.php:134
+#: elementor/widgets/class-destination-with-slider-two-elementor-widget.php:162
+#: elementor/widgets/class-destination-with-slider-two-elementor-widget.php:204
+#: elementor/widgets/class-featured-destination-elementor-widget.php:98
+#: elementor/widgets/class-featured-destination-elementor-widget.php:127
+#: elementor/widgets/class-hotspot-elementor-widget.php:191
+#: elementor/widgets/class-hotspot-elementor-widget.php:212
+#: elementor/widgets/class-hotspot-elementor-widget.php:242
+#: elementor/widgets/class-newsletter-one-elementor-widget.php:195
+#: elementor/widgets/class-newsletter-one-elementor-widget.php:249
+#: elementor/widgets/class-newsletter-one-elementor-widget.php:278
+#: elementor/widgets/class-newsletter-one-elementor-widget.php:406
+#: elementor/widgets/class-newsletter-one-elementor-widget.php:461
+#: elementor/widgets/class-newsletter-two-elementor-widget.php:208
+#: elementor/widgets/class-newsletter-two-elementor-widget.php:326
+#: elementor/widgets/class-newsletter-two-elementor-widget.php:390
+#: elementor/widgets/class-newsletter-two-elementor-widget.php:461
+#: elementor/widgets/class-offer-tour-package-elementor-widget.php:235
+#: elementor/widgets/class-offer-tour-package-elementor-widget.php:288
+#: elementor/widgets/class-offer-tour-package-elementor-widget.php:383
+#: elementor/widgets/class-offer-tour-package-elementor-widget.php:438
+#: elementor/widgets/class-offer-tour-package-elementor-widget.php:550
+#: elementor/widgets/class-offer-tour-package-elementor-widget.php:614
+#: elementor/widgets/class-offer-tour-package-elementor-widget.php:685
+#: elementor/widgets/class-offer-tour-package-elementor-widget.php:715
+#: elementor/widgets/class-package-by-discount-elementor-widget.php:223
+#: elementor/widgets/class-package-by-discount-elementor-widget.php:273
+#: elementor/widgets/class-package-by-discount-elementor-widget.php:364
+#: elementor/widgets/class-package-by-discount-elementor-widget.php:397
+#: elementor/widgets/class-package-by-discount-elementor-widget.php:464
+#: elementor/widgets/class-package-by-discount-elementor-widget.php:528
+#: elementor/widgets/class-package-by-discount-elementor-widget.php:599
+#: elementor/widgets/class-package-by-discount-elementor-widget.php:628
+#: elementor/widgets/class-popular-tour-package-elementor-widget.php:227
+#: elementor/widgets/class-popular-tour-package-elementor-widget.php:274
+#: elementor/widgets/class-popular-tour-package-elementor-widget.php:407
+#: elementor/widgets/class-popular-tour-package-elementor-widget.php:471
+#: elementor/widgets/class-popular-tour-package-elementor-widget.php:542
+#: elementor/widgets/class-popular-tour-package-elementor-widget.php:571
+#: elementor/widgets/class-search-elementor-widget.php:98
+#: elementor/widgets/class-search-elementor-widget.php:162
+#: elementor/widgets/class-slider-four-elementor-widget.php:370
+#: elementor/widgets/class-slider-four-elementor-widget.php:428
+#: elementor/widgets/class-slider-four-elementor-widget.php:598
+#: elementor/widgets/class-slider-four-elementor-widget.php:662
+#: elementor/widgets/class-slider-one-elementor-widget.php:285
+#: elementor/widgets/class-slider-one-elementor-widget.php:343
+#: elementor/widgets/class-slider-one-elementor-widget.php:410
+#: elementor/widgets/class-slider-one-elementor-widget.php:502
+#: elementor/widgets/class-slider-one-elementor-widget.php:569
+#: elementor/widgets/class-slider-one-elementor-widget.php:654
+#: elementor/widgets/class-slider-three-elementor-widget.php:434
+#: elementor/widgets/class-slider-three-elementor-widget.php:493
+#: elementor/widgets/class-slider-three-elementor-widget.php:549
+#: elementor/widgets/class-slider-three-elementor-widget.php:727
+#: elementor/widgets/class-slider-three-elementor-widget.php:791
+#: elementor/widgets/class-slider-two-elementor-widget.php:312
+#: elementor/widgets/class-slider-two-elementor-widget.php:375
+#: elementor/widgets/class-slider-two-elementor-widget.php:429
+#: elementor/widgets/class-slider-two-elementor-widget.php:516
+#: elementor/widgets/class-slider-two-elementor-widget.php:591
+#: elementor/widgets/class-testimonial-one-elementor-widget.php:250
+#: elementor/widgets/class-testimonial-one-elementor-widget.php:284
+#: elementor/widgets/class-testimonial-one-elementor-widget.php:432
+#: elementor/widgets/class-testimonial-one-elementor-widget.php:474
+#: elementor/widgets/class-testimonial-one-elementor-widget.php:518
+#: elementor/widgets/class-testimonial-one-elementor-widget.php:591
+#: elementor/widgets/class-testimonial-three-elementor-widget.php:262
+#: elementor/widgets/class-testimonial-three-elementor-widget.php:318
+#: elementor/widgets/class-testimonial-three-elementor-widget.php:364
+#: elementor/widgets/class-testimonial-three-elementor-widget.php:396
+#: elementor/widgets/class-testimonial-three-elementor-widget.php:427
+#: elementor/widgets/class-testimonial-three-elementor-widget.php:463
+#: elementor/widgets/class-testimonial-two-elementor-widget.php:340
+#: elementor/widgets/class-testimonial-two-elementor-widget.php:374
+#: elementor/widgets/class-testimonial-two-elementor-widget.php:406
+#: elementor/widgets/class-testimonial-two-elementor-widget.php:456
+#: elementor/widgets/class-testimonial-two-elementor-widget.php:489
+#: elementor/widgets/class-testimonial-two-elementor-widget.php:537
+#: elementor/widgets/class-testimonial-two-elementor-widget.php:579
+#: elementor/widgets/class-testimonial-two-elementor-widget.php:620
+#: elementor/widgets/class-testimonial-two-elementor-widget.php:666
+#: elementor/widgets/class-tour-guides-one-elementor-widget.php:194
+#: elementor/widgets/class-tour-guides-one-elementor-widget.php:226
+#: elementor/widgets/class-tour-guides-three-elementor-widget.php:228
+#: elementor/widgets/class-tour-guides-three-elementor-widget.php:279
+#: elementor/widgets/class-tour-guides-two-elementor-widget.php:264
+#: elementor/widgets/class-tour-guides-two-elementor-widget.php:315
+#: elementor/widgets/class-turio-package-by-destination-elementor-widget.php:225
+#: elementor/widgets/class-turio-package-by-destination-elementor-widget.php:295
+#: elementor/widgets/class-turio-package-by-destination-elementor-widget.php:363
+#: elementor/widgets/class-turio-package-by-destination-elementor-widget.php:397
+#: elementor/widgets/class-turio-package-by-destination-elementor-widget.php:488
+#: elementor/widgets/class-turio-package-by-destination-elementor-widget.php:552
+#: elementor/widgets/class-turio-package-by-destination-elementor-widget.php:625
+#: elementor/widgets/class-turio-package-by-destination-elementor-widget.php:740
+#: elementor/widgets/class-turio-single-package-elementor-widget.php:199
+#: elementor/widgets/class-turio-single-package-elementor-widget.php:252
+#: elementor/widgets/class-turio-single-package-elementor-widget.php:303
+#: elementor/widgets/class-turio-single-package-elementor-widget.php:368
+#: elementor/widgets/class-turio-single-package-elementor-widget.php:432
+#: elementor/widgets/class-turio-single-package-elementor-widget.php:503
+#: elementor/widgets/class-turio-single-package-elementor-widget.php:532
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:276
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:331
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:394
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:440
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:570
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:634
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:705
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:734
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:832
+#: library/codestar-framework/fields/background/background.php:278
+msgid "Color"
+msgstr ""
+
+#: elementor/widgets/class-blog-one-elementor-widget.php:185
+#: elementor/widgets/class-blog-one-elementor-widget.php:271
+#: elementor/widgets/class-blog-one-elementor-widget.php:360
+#: elementor/widgets/class-blog-one-elementor-widget.php:392
+#: elementor/widgets/class-blog-three-elementor-widget.php:186
+#: elementor/widgets/class-blog-three-elementor-widget.php:282
+#: elementor/widgets/class-blog-three-elementor-widget.php:370
+#: elementor/widgets/class-blog-three-elementor-widget.php:402
+#: elementor/widgets/class-blog-two-elementor-widget.php:119
+#: elementor/widgets/class-blog-two-elementor-widget.php:175
+#: elementor/widgets/class-blog-two-elementor-widget.php:209
+#: elementor/widgets/class-button-elementor-widget.php:169
+#: elementor/widgets/class-contact-details-elementor-widget.php:160
+#: elementor/widgets/class-contact-details-elementor-widget.php:191
+#: elementor/widgets/class-contact-details-elementor-widget.php:222
+#: elementor/widgets/class-destination-grid-elementor-widget.php:160
+#: elementor/widgets/class-destination-grid-elementor-widget.php:189
+#: elementor/widgets/class-destination-with-slider-one-elementor-widget.php:196
+#: elementor/widgets/class-destination-with-slider-one-elementor-widget.php:250
+#: elementor/widgets/class-destination-with-slider-one-elementor-widget.php:335
+#: elementor/widgets/class-destination-with-slider-one-elementor-widget.php:374
+#: elementor/widgets/class-destination-with-slider-two-elementor-widget.php:144
+#: elementor/widgets/class-destination-with-slider-two-elementor-widget.php:172
+#: elementor/widgets/class-faq-elementor-widget.php:156
+#: elementor/widgets/class-faq-elementor-widget.php:195
+#: elementor/widgets/class-faq-elementor-widget.php:234
+#: elementor/widgets/class-featured-destination-elementor-widget.php:108
+#: elementor/widgets/class-featured-destination-elementor-widget.php:147
+#: elementor/widgets/class-heading-elementor-widget.php:168
+#: elementor/widgets/class-heading-elementor-widget.php:227
+#: elementor/widgets/class-heading-elementor-widget.php:294
+#: elementor/widgets/class-hotspot-elementor-widget.php:181
+#: elementor/widgets/class-hotspot-elementor-widget.php:222
+#: elementor/widgets/class-hotspot-elementor-widget.php:252
+#: elementor/widgets/class-newsletter-one-elementor-widget.php:206
+#: elementor/widgets/class-newsletter-one-elementor-widget.php:259
+#: elementor/widgets/class-newsletter-one-elementor-widget.php:288
+#: elementor/widgets/class-newsletter-one-elementor-widget.php:417
+#: elementor/widgets/class-newsletter-one-elementor-widget.php:471
+#: elementor/widgets/class-newsletter-two-elementor-widget.php:230
+#: elementor/widgets/class-newsletter-two-elementor-widget.php:267
+#: elementor/widgets/class-newsletter-two-elementor-widget.php:358
+#: elementor/widgets/class-newsletter-two-elementor-widget.php:425
+#: elementor/widgets/class-newsletter-two-elementor-widget.php:481
+#: elementor/widgets/class-newsletter-two-elementor-widget.php:517
+#: elementor/widgets/class-offer-tour-package-elementor-widget.php:246
+#: elementor/widgets/class-offer-tour-package-elementor-widget.php:373
+#: elementor/widgets/class-offer-tour-package-elementor-widget.php:429
+#: elementor/widgets/class-offer-tour-package-elementor-widget.php:582
+#: elementor/widgets/class-offer-tour-package-elementor-widget.php:649
+#: elementor/widgets/class-offer-tour-package-elementor-widget.php:695
+#: elementor/widgets/class-offer-tour-package-elementor-widget.php:725
+#: elementor/widgets/class-package-by-discount-elementor-widget.php:233
+#: elementor/widgets/class-package-by-discount-elementor-widget.php:354
+#: elementor/widgets/class-package-by-discount-elementor-widget.php:388
+#: elementor/widgets/class-package-by-discount-elementor-widget.php:496
+#: elementor/widgets/class-package-by-discount-elementor-widget.php:563
+#: elementor/widgets/class-package-by-discount-elementor-widget.php:609
+#: elementor/widgets/class-package-by-discount-elementor-widget.php:638
+#: elementor/widgets/class-popular-tour-package-elementor-widget.php:217
+#: elementor/widgets/class-popular-tour-package-elementor-widget.php:285
+#: elementor/widgets/class-popular-tour-package-elementor-widget.php:439
+#: elementor/widgets/class-popular-tour-package-elementor-widget.php:506
+#: elementor/widgets/class-popular-tour-package-elementor-widget.php:552
+#: elementor/widgets/class-popular-tour-package-elementor-widget.php:581
+#: elementor/widgets/class-search-elementor-widget.php:130
+#: elementor/widgets/class-search-elementor-widget.php:197
+#: elementor/widgets/class-slider-four-elementor-widget.php:360
+#: elementor/widgets/class-slider-four-elementor-widget.php:418
+#: elementor/widgets/class-slider-four-elementor-widget.php:630
+#: elementor/widgets/class-slider-four-elementor-widget.php:697
+#: elementor/widgets/class-slider-one-elementor-widget.php:297
+#: elementor/widgets/class-slider-one-elementor-widget.php:366
+#: elementor/widgets/class-slider-one-elementor-widget.php:421
+#: elementor/widgets/class-slider-one-elementor-widget.php:536
+#: elementor/widgets/class-slider-one-elementor-widget.php:607
+#: elementor/widgets/class-slider-three-elementor-widget.php:446
+#: elementor/widgets/class-slider-three-elementor-widget.php:504
+#: elementor/widgets/class-slider-three-elementor-widget.php:560
+#: elementor/widgets/class-slider-three-elementor-widget.php:759
+#: elementor/widgets/class-slider-three-elementor-widget.php:826
+#: elementor/widgets/class-slider-two-elementor-widget.php:271
+#: elementor/widgets/class-slider-two-elementor-widget.php:332
+#: elementor/widgets/class-slider-two-elementor-widget.php:386
+#: elementor/widgets/class-slider-two-elementor-widget.php:440
+#: elementor/widgets/class-slider-two-elementor-widget.php:559
+#: elementor/widgets/class-slider-two-elementor-widget.php:626
+#: elementor/widgets/class-testimonial-one-elementor-widget.php:262
+#: elementor/widgets/class-testimonial-one-elementor-widget.php:294
+#: elementor/widgets/class-testimonial-one-elementor-widget.php:452
+#: elementor/widgets/class-testimonial-one-elementor-widget.php:611
+#: elementor/widgets/class-testimonial-three-elementor-widget.php:274
+#: elementor/widgets/class-testimonial-three-elementor-widget.php:374
+#: elementor/widgets/class-testimonial-three-elementor-widget.php:406
+#: elementor/widgets/class-testimonial-three-elementor-widget.php:437
+#: elementor/widgets/class-testimonial-two-elementor-widget.php:352
+#: elementor/widgets/class-testimonial-two-elementor-widget.php:384
+#: elementor/widgets/class-testimonial-two-elementor-widget.php:466
+#: elementor/widgets/class-testimonial-two-elementor-widget.php:557
+#: elementor/widgets/class-testimonial-two-elementor-widget.php:599
+#: elementor/widgets/class-testimonial-two-elementor-widget.php:640
+#: elementor/widgets/class-tour-guides-one-elementor-widget.php:184
+#: elementor/widgets/class-tour-guides-one-elementor-widget.php:216
+#: elementor/widgets/class-tour-guides-three-elementor-widget.php:238
+#: elementor/widgets/class-tour-guides-three-elementor-widget.php:289
+#: elementor/widgets/class-tour-guides-two-elementor-widget.php:274
+#: elementor/widgets/class-tour-guides-two-elementor-widget.php:325
+#: elementor/widgets/class-turio-package-by-destination-elementor-widget.php:235
+#: elementor/widgets/class-turio-package-by-destination-elementor-widget.php:306
+#: elementor/widgets/class-turio-package-by-destination-elementor-widget.php:373
+#: elementor/widgets/class-turio-package-by-destination-elementor-widget.php:408
+#: elementor/widgets/class-turio-package-by-destination-elementor-widget.php:520
+#: elementor/widgets/class-turio-package-by-destination-elementor-widget.php:587
+#: elementor/widgets/class-turio-package-by-destination-elementor-widget.php:635
+#: elementor/widgets/class-turio-package-by-destination-elementor-widget.php:675
+#: elementor/widgets/class-turio-package-by-destination-elementor-widget.php:750
+#: elementor/widgets/class-turio-single-package-elementor-widget.php:209
+#: elementor/widgets/class-turio-single-package-elementor-widget.php:262
+#: elementor/widgets/class-turio-single-package-elementor-widget.php:313
+#: elementor/widgets/class-turio-single-package-elementor-widget.php:400
+#: elementor/widgets/class-turio-single-package-elementor-widget.php:467
+#: elementor/widgets/class-turio-single-package-elementor-widget.php:513
+#: elementor/widgets/class-turio-single-package-elementor-widget.php:542
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:287
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:342
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:384
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:450
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:602
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:669
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:715
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:744
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:852
+#: elementor/widgets/class-why-we-one-elementor-widget.php:206
+#: elementor/widgets/class-why-we-one-elementor-widget.php:233
+#: elementor/widgets/class-why-we-one-elementor-widget.php:260
+#: elementor/widgets/class-why-we-one-elementor-widget.php:286
+#: elementor/widgets/class-why-we-two-elementor-widget.php:187
+#: elementor/widgets/class-why-we-two-elementor-widget.php:215
+#: elementor/widgets/class-why-we-two-elementor-widget.php:243
+#: elementor/widgets/class-why-we-two-elementor-widget.php:270
+msgid "Typography"
+msgstr ""
+
+#: elementor/widgets/class-blog-one-elementor-widget.php:205
+msgid "Background Hover Color"
+msgstr ""
+
+#: elementor/widgets/class-blog-one-elementor-widget.php:216
+#: elementor/widgets/class-blog-one-elementor-widget.php:291
+#: elementor/widgets/class-blog-three-elementor-widget.php:227
+#: elementor/widgets/class-blog-three-elementor-widget.php:302
+#: elementor/widgets/class-button-elementor-widget.php:103
+#: elementor/widgets/class-destination-with-slider-one-elementor-widget.php:204
+#: elementor/widgets/class-destination-with-slider-one-elementor-widget.php:258
+#: elementor/widgets/class-heading-elementor-widget.php:176
+#: elementor/widgets/class-heading-elementor-widget.php:235
+#: elementor/widgets/class-heading-elementor-widget.php:309
+#: elementor/widgets/class-newsletter-one-elementor-widget.php:216
+#: elementor/widgets/class-newsletter-one-elementor-widget.php:297
+#: elementor/widgets/class-newsletter-one-elementor-widget.php:426
+#: elementor/widgets/class-newsletter-one-elementor-widget.php:480
+#: elementor/widgets/class-newsletter-two-elementor-widget.php:292
+#: elementor/widgets/class-offer-tour-package-elementor-widget.php:404
+#: elementor/widgets/class-offer-tour-package-elementor-widget.php:493
+#: elementor/widgets/class-offer-tour-package-elementor-widget.php:518
+#: elementor/widgets/class-package-by-discount-elementor-widget.php:420
+#: elementor/widgets/class-popular-tour-package-elementor-widget.php:248
+#: elementor/widgets/class-popular-tour-package-elementor-widget.php:339
+#: elementor/widgets/class-popular-tour-package-elementor-widget.php:375
+#: elementor/widgets/class-search-elementor-widget.php:64
+#: elementor/widgets/class-slider-four-elementor-widget.php:383
+#: elementor/widgets/class-slider-four-elementor-widget.php:439
+#: elementor/widgets/class-slider-four-elementor-widget.php:564
+#: elementor/widgets/class-slider-one-elementor-widget.php:306
+#: elementor/widgets/class-slider-one-elementor-widget.php:375
+#: elementor/widgets/class-slider-one-elementor-widget.php:430
+#: elementor/widgets/class-slider-one-elementor-widget.php:466
+#: elementor/widgets/class-slider-three-elementor-widget.php:456
+#: elementor/widgets/class-slider-three-elementor-widget.php:514
+#: elementor/widgets/class-slider-three-elementor-widget.php:569
+#: elementor/widgets/class-slider-three-elementor-widget.php:693
+#: elementor/widgets/class-slider-two-elementor-widget.php:280
+#: elementor/widgets/class-slider-two-elementor-widget.php:341
+#: elementor/widgets/class-slider-two-elementor-widget.php:395
+#: elementor/widgets/class-slider-two-elementor-widget.php:449
+#: elementor/widgets/class-slider-two-elementor-widget.php:482
+#: elementor/widgets/class-testimonial-three-elementor-widget.php:283
+#: elementor/widgets/class-tour-guides-three-elementor-widget.php:247
+#: elementor/widgets/class-tour-guides-three-elementor-widget.php:298
+#: elementor/widgets/class-tour-guides-two-elementor-widget.php:283
+#: elementor/widgets/class-tour-guides-two-elementor-widget.php:334
+#: elementor/widgets/class-turio-package-by-destination-elementor-widget.php:253
+#: elementor/widgets/class-turio-package-by-destination-elementor-widget.php:327
+#: elementor/widgets/class-turio-package-by-destination-elementor-widget.php:416
+#: elementor/widgets/class-turio-package-by-destination-elementor-widget.php:454
+#: elementor/widgets/class-turio-package-by-destination-elementor-widget.php:705
+#: elementor/widgets/class-turio-single-package-elementor-widget.php:218
+#: elementor/widgets/class-turio-single-package-elementor-widget.php:271
+#: elementor/widgets/class-turio-single-package-elementor-widget.php:334
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:296
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:351
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:415
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:490
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:526
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:893
+msgid "Padding"
+msgstr ""
+
+#: elementor/widgets/class-blog-one-elementor-widget.php:227
+#: elementor/widgets/class-blog-one-elementor-widget.php:302
+#: elementor/widgets/class-blog-three-elementor-widget.php:238
+#: elementor/widgets/class-blog-three-elementor-widget.php:313
+#: elementor/widgets/class-button-elementor-widget.php:115
+#: elementor/widgets/class-destination-with-slider-one-elementor-widget.php:216
+#: elementor/widgets/class-destination-with-slider-one-elementor-widget.php:270
+#: elementor/widgets/class-heading-elementor-widget.php:187
+#: elementor/widgets/class-heading-elementor-widget.php:254
+#: elementor/widgets/class-heading-elementor-widget.php:320
+#: elementor/widgets/class-newsletter-one-elementor-widget.php:228
+#: elementor/widgets/class-newsletter-one-elementor-widget.php:308
+#: elementor/widgets/class-newsletter-one-elementor-widget.php:437
+#: elementor/widgets/class-newsletter-one-elementor-widget.php:491
+#: elementor/widgets/class-newsletter-two-elementor-widget.php:304
+#: elementor/widgets/class-offer-tour-package-elementor-widget.php:393
+#: elementor/widgets/class-offer-tour-package-elementor-widget.php:481
+#: elementor/widgets/class-offer-tour-package-elementor-widget.php:530
+#: elementor/widgets/class-package-by-discount-elementor-widget.php:432
+#: elementor/widgets/class-popular-tour-package-elementor-widget.php:237
+#: elementor/widgets/class-popular-tour-package-elementor-widget.php:351
+#: elementor/widgets/class-popular-tour-package-elementor-widget.php:387
+#: elementor/widgets/class-search-elementor-widget.php:76
+#: elementor/widgets/class-slider-four-elementor-widget.php:396
+#: elementor/widgets/class-slider-four-elementor-widget.php:452
+#: elementor/widgets/class-slider-four-elementor-widget.php:576
+#: elementor/widgets/class-slider-one-elementor-widget.php:319
+#: elementor/widgets/class-slider-one-elementor-widget.php:388
+#: elementor/widgets/class-slider-one-elementor-widget.php:443
+#: elementor/widgets/class-slider-one-elementor-widget.php:479
+#: elementor/widgets/class-slider-three-elementor-widget.php:469
+#: elementor/widgets/class-slider-three-elementor-widget.php:527
+#: elementor/widgets/class-slider-three-elementor-widget.php:582
+#: elementor/widgets/class-slider-three-elementor-widget.php:705
+#: elementor/widgets/class-slider-two-elementor-widget.php:292
+#: elementor/widgets/class-slider-two-elementor-widget.php:353
+#: elementor/widgets/class-slider-two-elementor-widget.php:407
+#: elementor/widgets/class-slider-two-elementor-widget.php:461
+#: elementor/widgets/class-slider-two-elementor-widget.php:494
+#: elementor/widgets/class-testimonial-one-elementor-widget.php:570
+#: elementor/widgets/class-testimonial-three-elementor-widget.php:295
+#: elementor/widgets/class-tour-guides-three-elementor-widget.php:259
+#: elementor/widgets/class-tour-guides-three-elementor-widget.php:310
+#: elementor/widgets/class-tour-guides-two-elementor-widget.php:295
+#: elementor/widgets/class-tour-guides-two-elementor-widget.php:346
+#: elementor/widgets/class-turio-package-by-destination-elementor-widget.php:264
+#: elementor/widgets/class-turio-package-by-destination-elementor-widget.php:339
+#: elementor/widgets/class-turio-package-by-destination-elementor-widget.php:427
+#: elementor/widgets/class-turio-package-by-destination-elementor-widget.php:466
+#: elementor/widgets/class-turio-package-by-destination-elementor-widget.php:716
+#: elementor/widgets/class-turio-single-package-elementor-widget.php:230
+#: elementor/widgets/class-turio-single-package-elementor-widget.php:283
+#: elementor/widgets/class-turio-single-package-elementor-widget.php:346
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:308
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:363
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:404
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:502
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:538
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:905
+msgid "Margin"
+msgstr ""
+
+#: elementor/widgets/class-blog-one-elementor-widget.php:238
+#: elementor/widgets/class-blog-three-elementor-widget.php:141
+#: elementor/widgets/class-blog-three-elementor-widget.php:249
+#: elementor/widgets/class-button-elementor-widget.php:179
+#: elementor/widgets/class-button-elementor-widget.php:235
+#: elementor/widgets/class-destination-grid-elementor-widget.php:111
+#: elementor/widgets/class-destination-with-slider-one-elementor-widget.php:162
+#: elementor/widgets/class-destination-with-slider-two-elementor-widget.php:113
+#: elementor/widgets/class-newsletter-one-elementor-widget.php:521
+#: elementor/widgets/class-newsletter-two-elementor-widget.php:368
+#: elementor/widgets/class-newsletter-two-elementor-widget.php:435
+#: elementor/widgets/class-offer-tour-package-elementor-widget.php:341
+#: elementor/widgets/class-offer-tour-package-elementor-widget.php:592
+#: elementor/widgets/class-offer-tour-package-elementor-widget.php:659
+#: elementor/widgets/class-package-by-discount-elementor-widget.php:323
+#: elementor/widgets/class-package-by-discount-elementor-widget.php:506
+#: elementor/widgets/class-package-by-discount-elementor-widget.php:573
+#: elementor/widgets/class-popular-tour-package-elementor-widget.php:185
+#: elementor/widgets/class-popular-tour-package-elementor-widget.php:327
+#: elementor/widgets/class-popular-tour-package-elementor-widget.php:449
+#: elementor/widgets/class-popular-tour-package-elementor-widget.php:516
+#: elementor/widgets/class-search-elementor-widget.php:140
+#: elementor/widgets/class-search-elementor-widget.php:207
+#: elementor/widgets/class-slider-four-elementor-widget.php:640
+#: elementor/widgets/class-slider-four-elementor-widget.php:707
+#: elementor/widgets/class-slider-one-elementor-widget.php:546
+#: elementor/widgets/class-slider-one-elementor-widget.php:620
+#: elementor/widgets/class-slider-three-elementor-widget.php:769
+#: elementor/widgets/class-slider-three-elementor-widget.php:836
+#: elementor/widgets/class-slider-two-elementor-widget.php:569
+#: elementor/widgets/class-slider-two-elementor-widget.php:636
+#: elementor/widgets/class-testimonial-one-elementor-widget.php:404
+#: elementor/widgets/class-testimonial-three-elementor-widget.php:230
+#: elementor/widgets/class-testimonial-two-elementor-widget.php:308
+#: elementor/widgets/class-tour-guides-three-elementor-widget.php:200
+#: elementor/widgets/class-tour-guides-three-elementor-widget.php:370
+#: elementor/widgets/class-tour-guides-two-elementor-widget.php:236
+#: elementor/widgets/class-turio-package-by-destination-elementor-widget.php:188
+#: elementor/widgets/class-turio-package-by-destination-elementor-widget.php:275
+#: elementor/widgets/class-turio-package-by-destination-elementor-widget.php:530
+#: elementor/widgets/class-turio-package-by-destination-elementor-widget.php:597
+#: elementor/widgets/class-turio-single-package-elementor-widget.php:166
+#: elementor/widgets/class-turio-single-package-elementor-widget.php:410
+#: elementor/widgets/class-turio-single-package-elementor-widget.php:477
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:244
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:612
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:679
+msgid "Border Radius"
+msgstr ""
+
+#: elementor/widgets/class-blog-one-elementor-widget.php:280
+#: elementor/widgets/class-blog-three-elementor-widget.php:206
+#: elementor/widgets/class-blog-three-elementor-widget.php:291
+#: elementor/widgets/class-offer-tour-package-elementor-widget.php:448
+#: elementor/widgets/class-popular-tour-package-elementor-widget.php:305
+#: elementor/widgets/class-testimonial-one-elementor-widget.php:442
+#: elementor/widgets/class-testimonial-one-elementor-widget.php:530
+#: elementor/widgets/class-testimonial-one-elementor-widget.php:601
+#: elementor/widgets/class-testimonial-two-elementor-widget.php:547
+#: elementor/widgets/class-testimonial-two-elementor-widget.php:589
+#: elementor/widgets/class-testimonial-two-elementor-widget.php:630
+#: elementor/widgets/class-turio-package-by-destination-elementor-widget.php:314
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:480
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:842
+msgid "Hover Color"
+msgstr ""
+
+#: elementor/widgets/class-blog-one-elementor-widget.php:315
+#: elementor/widgets/class-blog-three-elementor-widget.php:326
+msgid "Icon (Author & Comment)"
+msgstr ""
+
+#: elementor/widgets/class-blog-one-elementor-widget.php:340
+#: elementor/widgets/class-blog-three-elementor-widget.php:350
+msgid "Author Name"
+msgstr ""
+
+#: elementor/widgets/class-blog-one-elementor-widget.php:373
+#: elementor/widgets/class-blog-three-elementor-widget.php:383
+msgid "Comment"
+msgstr ""
+
+#: elementor/widgets/class-blog-one-elementor-widget.php:457
+#: elementor/widgets/class-blog-three-elementor-widget.php:465
+#: elementor/widgets/class-blog-two-elementor-widget.php:311
+#: inc/class-turio-core-helper-functions.php:250
+msgid "By "
+msgstr ""
+
+#: elementor/widgets/class-blog-three-elementor-widget.php:21
+msgid "TX Blog Style Three"
+msgstr ""
+
+#: elementor/widgets/class-blog-three-elementor-widget.php:71
+#: elementor/widgets/class-blog-two-elementor-widget.php:54
+#: elementor/widgets/class-package-by-discount-elementor-widget.php:444
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:550
+msgid "Show Icon"
+msgstr ""
+
+#: elementor/widgets/class-blog-three-elementor-widget.php:216
+#: elementor/widgets/class-offer-tour-package-elementor-widget.php:469
+#: elementor/widgets/class-popular-tour-package-elementor-widget.php:316
+#: elementor/widgets/class-testimonial-one-elementor-widget.php:384
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:470
+msgid "Hover Background"
+msgstr ""
+
+#: elementor/widgets/class-blog-two-elementor-widget.php:18
+msgid "TX Blog Style Two"
+msgstr ""
+
+#: elementor/widgets/class-blog-two-elementor-widget.php:34
+msgid "Post Settings"
+msgstr ""
+
+#: elementor/widgets/class-blog-two-elementor-widget.php:42
+msgid "Show Category"
+msgstr ""
+
+#: elementor/widgets/class-blog-two-elementor-widget.php:44
+#: elementor/widgets/class-blog-two-elementor-widget.php:56
+#: elementor/widgets/class-package-by-discount-elementor-widget.php:446
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:552
+#: elementor/widgets/class-why-we-one-elementor-widget.php:42
+#: elementor/widgets/class-why-we-one-elementor-widget.php:101
+#: elementor/widgets/class-why-we-two-elementor-widget.php:42
+#: elementor/widgets/class-why-we-two-elementor-widget.php:53
+#: elementor/widgets/class-why-we-two-elementor-widget.php:135
+msgid "Show"
+msgstr ""
+
+#: elementor/widgets/class-blog-two-elementor-widget.php:45
+#: elementor/widgets/class-blog-two-elementor-widget.php:57
+#: elementor/widgets/class-package-by-discount-elementor-widget.php:447
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:553
+#: elementor/widgets/class-why-we-one-elementor-widget.php:43
+#: elementor/widgets/class-why-we-one-elementor-widget.php:102
+#: elementor/widgets/class-why-we-two-elementor-widget.php:43
+#: elementor/widgets/class-why-we-two-elementor-widget.php:54
+#: elementor/widgets/class-why-we-two-elementor-widget.php:136
+msgid "Hide"
+msgstr ""
+
+#: elementor/widgets/class-blog-two-elementor-widget.php:107
+msgid "Category Style"
+msgstr ""
+
+#: elementor/widgets/class-blog-two-elementor-widget.php:139
+#: elementor/widgets/class-newsletter-one-elementor-widget.php:161
+#: elementor/widgets/class-newsletter-one-elementor-widget.php:170
+#: elementor/widgets/class-newsletter-two-elementor-widget.php:112
+#: elementor/widgets/class-newsletter-two-elementor-widget.php:151
+#: elementor/widgets/class-slider-two-elementor-widget.php:223
+#: elementor/widgets/class-slider-two-elementor-widget.php:231
+#: elementor/widgets/class-testimonial-one-elementor-widget.php:224
+#: elementor/widgets/class-testimonial-three-elementor-widget.php:192
+#: elementor/widgets/class-testimonial-three-elementor-widget.php:201
+#: elementor/widgets/class-testimonial-two-elementor-widget.php:270
+#: elementor/widgets/class-testimonial-two-elementor-widget.php:279
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:60
+msgid "Background"
+msgstr ""
+
+#: elementor/widgets/class-blog-two-elementor-widget.php:151
+#: elementor/widgets/class-turio-package-by-destination-elementor-widget.php:695
+msgid "Background Hover"
+msgstr ""
+
+#: elementor/widgets/class-blog-two-elementor-widget.php:200
+msgid "Info Style"
+msgstr ""
+
+#: elementor/widgets/class-blog-two-elementor-widget.php:234
+#: elementor/widgets/class-card-carousel-elementor-widget.php:65
+#: elementor/widgets/class-card-carousel-elementor-widget.php:120
+#: elementor/widgets/class-hotspot-elementor-widget.php:173
+#: elementor/widgets/class-newsletter-one-elementor-widget.php:108
+msgid "Icon"
+msgstr ""
+
+#: elementor/widgets/class-button-elementor-widget.php:18
+msgid "TX Button"
+msgstr ""
+
+#: elementor/widgets/class-button-elementor-widget.php:41
+#: elementor/widgets/class-offer-tour-package-elementor-widget.php:107
+#: elementor/widgets/class-package-by-discount-elementor-widget.php:95
+#: elementor/widgets/class-popular-tour-package-elementor-widget.php:107
+#: elementor/widgets/class-search-elementor-widget.php:45
+#: elementor/widgets/class-turio-package-by-destination-elementor-widget.php:114
+#: elementor/widgets/class-turio-single-package-elementor-widget.php:107
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:133
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:208
+msgid "Button Text"
+msgstr ""
+
+#: elementor/widgets/class-button-elementor-widget.php:43
+#: elementor/widgets/class-button-elementor-widget.php:96
+#: elementor/widgets/class-newsletter-two-elementor-widget.php:59
+#: elementor/widgets/class-offer-tour-package-elementor-widget.php:509
+#: elementor/widgets/class-package-by-discount-elementor-widget.php:411
+#: elementor/widgets/class-popular-tour-package-elementor-widget.php:366
+#: elementor/widgets/class-search-elementor-widget.php:57
+#: elementor/widgets/class-slider-four-elementor-widget.php:175
+#: elementor/widgets/class-slider-four-elementor-widget.php:286
+#: elementor/widgets/class-slider-four-elementor-widget.php:557
+#: elementor/widgets/class-slider-one-elementor-widget.php:126
+#: elementor/widgets/class-slider-one-elementor-widget.php:242
+#: elementor/widgets/class-slider-one-elementor-widget.php:459
+#: elementor/widgets/class-slider-three-elementor-widget.php:140
+#: elementor/widgets/class-slider-three-elementor-widget.php:390
+#: elementor/widgets/class-slider-three-elementor-widget.php:686
+#: elementor/widgets/class-slider-two-elementor-widget.php:474
+#: elementor/widgets/class-turio-package-by-destination-elementor-widget.php:441
+#: elementor/widgets/class-turio-single-package-elementor-widget.php:325
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:517
+msgid "Button"
+msgstr ""
+
+#: elementor/widgets/class-button-elementor-widget.php:50
+msgid "Button URL"
+msgstr ""
+
+#: elementor/widgets/class-button-elementor-widget.php:52
+#: elementor/widgets/class-tour-guides-two-elementor-widget.php:114
+msgid "http://your-link.com"
+msgstr ""
+
+#: elementor/widgets/class-button-elementor-widget.php:64
+#: elementor/widgets/class-heading-elementor-widget.php:40
+#: elementor/widgets/class-newsletter-two-elementor-widget.php:82
+#: elementor/widgets/class-newsletter-two-elementor-widget.php:168
+#: elementor/widgets/class-slider-four-elementor-widget.php:318
+#: elementor/widgets/class-testimonial-two-elementor-widget.php:64
+msgid "Alignment"
+msgstr ""
+
+#: elementor/widgets/class-button-elementor-widget.php:68
+#: elementor/widgets/class-heading-elementor-widget.php:44
+#: elementor/widgets/class-newsletter-two-elementor-widget.php:86
+#: elementor/widgets/class-newsletter-two-elementor-widget.php:172
+#: elementor/widgets/class-slider-four-elementor-widget.php:322
+#: elementor/widgets/class-testimonial-two-elementor-widget.php:68
+#: library/codestar-framework/fields/typography/typography.php:171
+msgid "Left"
+msgstr ""
+
+#: elementor/widgets/class-button-elementor-widget.php:72
+#: elementor/widgets/class-heading-elementor-widget.php:48
+#: elementor/widgets/class-newsletter-two-elementor-widget.php:90
+#: elementor/widgets/class-newsletter-two-elementor-widget.php:176
+#: elementor/widgets/class-slider-four-elementor-widget.php:326
+#: elementor/widgets/class-testimonial-two-elementor-widget.php:72
+#: library/codestar-framework/fields/typography/typography.php:172
+msgid "Center"
+msgstr ""
+
+#: elementor/widgets/class-button-elementor-widget.php:76
+#: elementor/widgets/class-heading-elementor-widget.php:52
+#: elementor/widgets/class-newsletter-two-elementor-widget.php:94
+#: elementor/widgets/class-newsletter-two-elementor-widget.php:180
+#: elementor/widgets/class-slider-four-elementor-widget.php:330
+#: elementor/widgets/class-testimonial-two-elementor-widget.php:76
+#: library/codestar-framework/fields/typography/typography.php:173
+msgid "Right"
+msgstr ""
+
+#: elementor/widgets/class-button-elementor-widget.php:80
+#: elementor/widgets/class-heading-elementor-widget.php:56
+#: elementor/widgets/class-newsletter-two-elementor-widget.php:98
+#: elementor/widgets/class-newsletter-two-elementor-widget.php:184
+#: elementor/widgets/class-slider-four-elementor-widget.php:334
+#: elementor/widgets/class-testimonial-two-elementor-widget.php:80
+msgid "Justified"
+msgstr ""
+
+#: elementor/widgets/class-button-elementor-widget.php:130
+#: elementor/widgets/class-newsletter-two-elementor-widget.php:319
+#: elementor/widgets/class-offer-tour-package-elementor-widget.php:229
+#: elementor/widgets/class-offer-tour-package-elementor-widget.php:543
+#: elementor/widgets/class-package-by-discount-elementor-widget.php:217
+#: elementor/widgets/class-package-by-discount-elementor-widget.php:457
+#: elementor/widgets/class-popular-tour-package-elementor-widget.php:400
+#: elementor/widgets/class-search-elementor-widget.php:91
+#: elementor/widgets/class-slider-four-elementor-widget.php:591
+#: elementor/widgets/class-slider-one-elementor-widget.php:495
+#: elementor/widgets/class-slider-three-elementor-widget.php:720
+#: elementor/widgets/class-slider-two-elementor-widget.php:509
+#: elementor/widgets/class-turio-package-by-destination-elementor-widget.php:481
+#: elementor/widgets/class-turio-single-package-elementor-widget.php:361
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:563
+#: library/codestar-framework/fields/background/background.php:270
+#: library/codestar-framework/fields/link_color/link_color.php:36
+#: library/codestar-framework/fields/typography/typography.php:186
+msgid "Normal"
+msgstr ""
+
+#: elementor/widgets/class-button-elementor-widget.php:161
+#: elementor/widgets/class-newsletter-two-elementor-widget.php:350
+#: elementor/widgets/class-offer-tour-package-elementor-widget.php:574
+#: elementor/widgets/class-package-by-discount-elementor-widget.php:488
+#: elementor/widgets/class-popular-tour-package-elementor-widget.php:431
+#: elementor/widgets/class-search-elementor-widget.php:122
+#: elementor/widgets/class-slider-four-elementor-widget.php:622
+#: elementor/widgets/class-slider-one-elementor-widget.php:528
+#: elementor/widgets/class-slider-three-elementor-widget.php:751
+#: elementor/widgets/class-slider-two-elementor-widget.php:551
+#: elementor/widgets/class-turio-package-by-destination-elementor-widget.php:512
+#: elementor/widgets/class-turio-single-package-elementor-widget.php:392
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:594
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:884
+msgid "Border"
+msgstr ""
+
+#: elementor/widgets/class-button-elementor-widget.php:194
+#: elementor/widgets/class-newsletter-two-elementor-widget.php:383
+#: elementor/widgets/class-offer-tour-package-elementor-widget.php:607
+#: elementor/widgets/class-popular-tour-package-elementor-widget.php:464
+#: elementor/widgets/class-search-elementor-widget.php:155
+#: elementor/widgets/class-slider-four-elementor-widget.php:655
+#: elementor/widgets/class-slider-one-elementor-widget.php:562
+#: elementor/widgets/class-slider-three-elementor-widget.php:784
+#: elementor/widgets/class-slider-two-elementor-widget.php:584
+#: elementor/widgets/class-turio-package-by-destination-elementor-widget.php:545
+#: elementor/widgets/class-turio-single-package-elementor-widget.php:425
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:627
+#: library/codestar-framework/fields/link_color/link_color.php:37
+msgid "Hover"
+msgstr ""
+
+#: elementor/widgets/class-button-elementor-widget.php:201
+#: elementor/widgets/class-heading-elementor-widget.php:157
+#: elementor/widgets/class-heading-elementor-widget.php:208
+#: elementor/widgets/class-heading-elementor-widget.php:283
+#: elementor/widgets/class-newsletter-two-elementor-widget.php:256
+#: elementor/widgets/class-newsletter-two-elementor-widget.php:506
+#: elementor/widgets/class-slider-two-elementor-widget.php:260
+#: elementor/widgets/class-tour-guides-two-elementor-widget.php:415
+msgid "Text Color"
+msgstr ""
+
+#: elementor/widgets/class-button-elementor-widget.php:225
+#: elementor/widgets/class-destination-with-slider-one-elementor-widget.php:306
+#: elementor/widgets/class-newsletter-two-elementor-widget.php:414
+#: elementor/widgets/class-offer-tour-package-elementor-widget.php:256
+#: elementor/widgets/class-offer-tour-package-elementor-widget.php:638
+#: elementor/widgets/class-package-by-discount-elementor-widget.php:243
+#: elementor/widgets/class-package-by-discount-elementor-widget.php:552
+#: elementor/widgets/class-popular-tour-package-elementor-widget.php:495
+#: elementor/widgets/class-search-elementor-widget.php:186
+#: elementor/widgets/class-slider-four-elementor-widget.php:491
+#: elementor/widgets/class-slider-four-elementor-widget.php:686
+#: elementor/widgets/class-slider-one-elementor-widget.php:595
+#: elementor/widgets/class-slider-three-elementor-widget.php:620
+#: elementor/widgets/class-slider-three-elementor-widget.php:815
+#: elementor/widgets/class-slider-two-elementor-widget.php:539
+#: elementor/widgets/class-slider-two-elementor-widget.php:615
+#: elementor/widgets/class-testimonial-two-elementor-widget.php:502
+#: elementor/widgets/class-turio-package-by-destination-elementor-widget.php:576
+#: elementor/widgets/class-turio-single-package-elementor-widget.php:456
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:658
+msgid "Border Color"
+msgstr ""
+
+#: elementor/widgets/class-card-carousel-elementor-widget.php:18
+msgid "TX Card Carousel"
+msgstr ""
+
+#: elementor/widgets/class-card-carousel-elementor-widget.php:44
+#: elementor/widgets/class-offer-tour-package-elementor-widget.php:119
+#: elementor/widgets/class-package-by-discount-elementor-widget.php:107
+msgid "Social"
+msgstr ""
+
+#: elementor/widgets/class-card-carousel-elementor-widget.php:46
+#: elementor/widgets/class-testimonial-one-elementor-widget.php:159
+#: elementor/widgets/class-testimonial-three-elementor-widget.php:123
+#: elementor/widgets/class-testimonial-two-elementor-widget.php:201
+msgid "John Due"
+msgstr ""
+
+#: elementor/widgets/class-card-carousel-elementor-widget.php:54
+#: elementor/widgets/class-slider-four-elementor-widget.php:144
+#: elementor/widgets/class-slider-one-elementor-widget.php:87
+#: elementor/widgets/class-slider-three-elementor-widget.php:101
+#: elementor/widgets/class-slider-two-elementor-widget.php:124
+#: elementor/widgets/class-testimonial-one-elementor-widget.php:146
+#: elementor/widgets/class-tour-guides-one-elementor-widget.php:55
+#: elementor/widgets/class-tour-guides-two-elementor-widget.php:74
+#: elementor/widgets/class-why-we-two-elementor-widget.php:144
+msgid "Choose Image"
+msgstr ""
+
+#: elementor/widgets/class-card-carousel-elementor-widget.php:77
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:218
+msgid "Button Link"
+msgstr ""
+
+#: elementor/widgets/class-card-carousel-elementor-widget.php:79
+#: elementor/widgets/class-newsletter-two-elementor-widget.php:71
+#: elementor/widgets/class-slider-four-elementor-widget.php:195
+#: elementor/widgets/class-slider-four-elementor-widget.php:306
+#: elementor/widgets/class-slider-one-elementor-widget.php:146
+#: elementor/widgets/class-slider-one-elementor-widget.php:262
+#: elementor/widgets/class-slider-three-elementor-widget.php:160
+#: elementor/widgets/class-slider-three-elementor-widget.php:211
+#: elementor/widgets/class-slider-three-elementor-widget.php:228
+#: elementor/widgets/class-slider-three-elementor-widget.php:245
+#: elementor/widgets/class-slider-three-elementor-widget.php:262
+#: elementor/widgets/class-slider-three-elementor-widget.php:278
+#: elementor/widgets/class-slider-three-elementor-widget.php:294
+#: elementor/widgets/class-slider-three-elementor-widget.php:310
+#: elementor/widgets/class-slider-three-elementor-widget.php:410
+#: elementor/widgets/class-slider-two-elementor-widget.php:155
+#: elementor/widgets/class-slider-two-elementor-widget.php:188
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:220
+#: elementor/widgets/class-why-we-one-elementor-widget.php:63
+msgid "https://your-link.com"
+msgstr ""
+
+#: elementor/widgets/class-card-carousel-elementor-widget.php:93
+msgid "Social Activity List"
+msgstr ""
+
+#: elementor/widgets/class-card-carousel-elementor-widget.php:98
+#: elementor/widgets/class-hotspot-elementor-widget.php:155
+#: elementor/widgets/class-slider-two-elementor-widget.php:206
+#: elementor/widgets/class-testimonial-two-elementor-widget.php:251
+msgid "Item 1"
+msgstr ""
+
+#: elementor/widgets/class-card-carousel-elementor-widget.php:102
+#: elementor/widgets/class-hotspot-elementor-widget.php:158
+#: elementor/widgets/class-slider-two-elementor-widget.php:209
+#: elementor/widgets/class-testimonial-two-elementor-widget.php:254
+msgid "Item 2"
+msgstr ""
+
+#: elementor/widgets/class-card-carousel-elementor-widget.php:105
+#: elementor/widgets/class-hotspot-elementor-widget.php:159
+#: elementor/widgets/class-slider-two-elementor-widget.php:210
+#: elementor/widgets/class-testimonial-two-elementor-widget.php:255
+msgid "Item 3"
+msgstr ""
+
+#: elementor/widgets/class-card-carousel-elementor-widget.php:128
+msgid "Overlay Color"
+msgstr ""
+
+#: elementor/widgets/class-card-carousel-elementor-widget.php:151
+#: elementor/widgets/class-testimonial-one-elementor-widget.php:485
+#: elementor/widgets/class-testimonial-three-elementor-widget.php:474
+#: elementor/widgets/class-testimonial-two-elementor-widget.php:677
+msgid "Size"
+msgstr ""
+
+#: elementor/widgets/class-contact-details-elementor-widget.php:19
+msgid "Contact Details"
+msgstr ""
+
+#: elementor/widgets/class-contact-details-elementor-widget.php:45
+#: elementor/widgets/class-hotspot-elementor-widget.php:55
+#: elementor/widgets/class-slider-four-elementor-widget.php:51
+#: elementor/widgets/class-slider-one-elementor-widget.php:51
+#: elementor/widgets/class-slider-three-elementor-widget.php:51
+msgid "Image"
+msgstr ""
+
+#: elementor/widgets/class-contact-details-elementor-widget.php:61
+#: elementor/widgets/class-gallery-elementor-widget.php:38
+msgid "Content"
+msgstr ""
+
+#: elementor/widgets/class-contact-details-elementor-widget.php:71
+msgid "Contact Info."
+msgstr ""
+
+#: elementor/widgets/class-contact-details-elementor-widget.php:82
+msgid "Item Section"
+msgstr ""
+
+#: elementor/widgets/class-contact-details-elementor-widget.php:93
+#: elementor/widgets/class-contact-details-elementor-widget.php:173
+#: elementor/widgets/class-faq-elementor-widget.php:166
+#: elementor/widgets/class-why-we-one-elementor-widget.php:130
+#: elementor/widgets/class-why-we-one-elementor-widget.php:243
+#: elementor/widgets/class-why-we-two-elementor-widget.php:82
+#: elementor/widgets/class-why-we-two-elementor-widget.php:225
+msgid "Item Title"
+msgstr ""
+
+#: elementor/widgets/class-contact-details-elementor-widget.php:95
+#: elementor/widgets/class-contact-details-elementor-widget.php:121
+msgid "Loacation."
+msgstr ""
+
+#: elementor/widgets/class-contact-details-elementor-widget.php:103
+#: elementor/widgets/class-contact-details-elementor-widget.php:204
+#: elementor/widgets/class-faq-elementor-widget.php:205
+#: elementor/widgets/class-why-we-one-elementor-widget.php:139
+#: elementor/widgets/class-why-we-one-elementor-widget.php:269
+#: elementor/widgets/class-why-we-two-elementor-widget.php:91
+#: elementor/widgets/class-why-we-two-elementor-widget.php:252
+msgid "Item Description"
+msgstr ""
+
+#: elementor/widgets/class-contact-details-elementor-widget.php:105
+msgid ""
+"<a href=\"#\">168/170, Ave 01, Streets Suite 666 Mirpur DOHS, Bangladesh</a>"
+msgstr ""
+
+#: elementor/widgets/class-contact-details-elementor-widget.php:113
+msgid "Icon Boxes"
+msgstr ""
+
+#: elementor/widgets/class-contact-details-elementor-widget.php:118
+msgid "Let's Talk"
+msgstr ""
+
+#: elementor/widgets/class-contact-details-elementor-widget.php:122
+msgid "Visit Us."
+msgstr ""
+
+#: elementor/widgets/class-contact-form-elementor-widget.php:18
+msgid "TX Contact Form"
+msgstr ""
+
+#: elementor/widgets/class-contact-form-elementor-widget.php:46
+msgid "Get a free Keystroke quote now"
+msgstr ""
+
+#: elementor/widgets/class-contact-form-elementor-widget.php:47
+#: elementor/widgets/class-newsletter-one-elementor-widget.php:49
+msgid "Type your title here"
+msgstr ""
+
+#: elementor/widgets/class-contact-form-elementor-widget.php:56
+#: elementor/widgets/class-heading-elementor-widget.php:130
+#: elementor/widgets/class-heading-elementor-widget.php:137
+#: elementor/widgets/class-heading-elementor-widget.php:276
+#: elementor/widgets/class-hotspot-elementor-widget.php:127
+#: elementor/widgets/class-hotspot-elementor-widget.php:235
+#: elementor/widgets/class-newsletter-one-elementor-widget.php:58
+#: elementor/widgets/class-newsletter-one-elementor-widget.php:65
+#: elementor/widgets/class-newsletter-one-elementor-widget.php:271
+#: elementor/widgets/class-newsletter-two-elementor-widget.php:50
+#: elementor/widgets/class-newsletter-two-elementor-widget.php:140
+#: elementor/widgets/class-slider-four-elementor-widget.php:165
+#: elementor/widgets/class-slider-four-elementor-widget.php:276
+#: elementor/widgets/class-slider-four-elementor-widget.php:411
+#: elementor/widgets/class-slider-one-elementor-widget.php:116
+#: elementor/widgets/class-slider-one-elementor-widget.php:232
+#: elementor/widgets/class-slider-one-elementor-widget.php:403
+#: elementor/widgets/class-slider-three-elementor-widget.php:130
+#: elementor/widgets/class-slider-three-elementor-widget.php:380
+#: elementor/widgets/class-slider-three-elementor-widget.php:542
+#: elementor/widgets/class-slider-two-elementor-widget.php:114
+#: elementor/widgets/class-slider-two-elementor-widget.php:422
+#: elementor/widgets/class-testimonial-two-elementor-widget.php:133
+#: elementor/widgets/class-testimonial-two-elementor-widget.php:364
+msgid "Description"
+msgstr ""
+
+#: elementor/widgets/class-contact-form-elementor-widget.php:58
+msgid "Your email address will not be published. Required fields are marked *"
+msgstr ""
+
+#: elementor/widgets/class-contact-form-elementor-widget.php:59
+#: elementor/widgets/class-newsletter-one-elementor-widget.php:69
+msgid "Type your description here"
+msgstr ""
+
+#: elementor/widgets/class-contact-form-elementor-widget.php:68
+#: elementor/widgets/class-newsletter-one-elementor-widget.php:78
+#: elementor/widgets/class-newsletter-one-elementor-widget.php:85
+msgid "Shortcode"
+msgstr ""
+
+#: elementor/widgets/class-contact-form-elementor-widget.php:71
+#: elementor/widgets/class-newsletter-one-elementor-widget.php:88
+msgid "Type your shortcode here"
+msgstr ""
+
+#: elementor/widgets/class-destination-grid-elementor-widget.php:18
+msgid "TX Destination Grid"
+msgstr ""
+
+#: elementor/widgets/class-destination-grid-elementor-widget.php:47
+msgid "6"
+msgstr ""
+
+#: elementor/widgets/class-destination-grid-elementor-widget.php:71
+#: elementor/widgets/class-destination-with-slider-one-elementor-widget.php:122
+#: elementor/widgets/class-destination-with-slider-two-elementor-widget.php:73
+#: elementor/widgets/class-featured-destination-elementor-widget.php:57
+msgid "Term ID"
+msgstr ""
+
+#: elementor/widgets/class-destination-grid-elementor-widget.php:72
+#: elementor/widgets/class-destination-with-slider-one-elementor-widget.php:123
+#: elementor/widgets/class-destination-with-slider-two-elementor-widget.php:74
+#: elementor/widgets/class-featured-destination-elementor-widget.php:58
+#: elementor/widgets/class-testimonial-one-elementor-widget.php:157
+#: elementor/widgets/class-testimonial-one-elementor-widget.php:425
+#: elementor/widgets/class-testimonial-three-elementor-widget.php:121
+#: elementor/widgets/class-testimonial-three-elementor-widget.php:357
+#: elementor/widgets/class-testimonial-two-elementor-widget.php:199
+#: elementor/widgets/class-testimonial-two-elementor-widget.php:530
+#: elementor/widgets/class-tour-guides-one-elementor-widget.php:65
+#: elementor/widgets/class-tour-guides-one-elementor-widget.php:177
+#: elementor/widgets/class-tour-guides-three-elementor-widget.php:72
+#: elementor/widgets/class-tour-guides-three-elementor-widget.php:221
+#: elementor/widgets/class-tour-guides-two-elementor-widget.php:84
+#: elementor/widgets/class-tour-guides-two-elementor-widget.php:257
+msgid "Name"
+msgstr ""
+
+#: elementor/widgets/class-destination-grid-elementor-widget.php:73
+#: elementor/widgets/class-destination-with-slider-one-elementor-widget.php:124
+#: elementor/widgets/class-destination-with-slider-two-elementor-widget.php:75
+#: elementor/widgets/class-featured-destination-elementor-widget.php:59
+msgid "Include"
+msgstr ""
+
+#: elementor/widgets/class-destination-grid-elementor-widget.php:93
+#: elementor/widgets/class-destination-with-slider-one-elementor-widget.php:144
+#: elementor/widgets/class-destination-with-slider-two-elementor-widget.php:95
+#: elementor/widgets/class-featured-destination-elementor-widget.php:80
+msgid "Destination Count"
+msgstr ""
+
+#: elementor/widgets/class-destination-grid-elementor-widget.php:133
+#: elementor/widgets/class-destination-with-slider-one-elementor-widget.php:319
+#: elementor/widgets/class-destination-with-slider-two-elementor-widget.php:127
+#: elementor/widgets/class-featured-destination-elementor-widget.php:91
+msgid "Destination Name"
+msgstr ""
+
+#: elementor/widgets/class-destination-grid-elementor-widget.php:150
+#: elementor/widgets/class-destination-with-slider-one-elementor-widget.php:364
+#: elementor/widgets/class-featured-destination-elementor-widget.php:137
+msgid "Hover Color (Border)"
+msgstr ""
+
+#: elementor/widgets/class-destination-grid-elementor-widget.php:172
+#: elementor/widgets/class-destination-with-slider-one-elementor-widget.php:347
+#: elementor/widgets/class-destination-with-slider-two-elementor-widget.php:155
+#: elementor/widgets/class-featured-destination-elementor-widget.php:120
+msgid "Place Count"
+msgstr ""
+
+#: elementor/widgets/class-destination-grid-elementor-widget.php:246
+#: elementor/widgets/class-destination-with-slider-one-elementor-widget.php:482
+#: elementor/widgets/class-destination-with-slider-two-elementor-widget.php:290
+#: elementor/widgets/class-featured-destination-elementor-widget.php:195
+msgid "Place"
+msgstr ""
+
+#: elementor/widgets/class-destination-with-slider-one-elementor-widget.php:18
+msgid "TX Destination With Slider One"
+msgstr ""
+
+#: elementor/widgets/class-destination-with-slider-one-elementor-widget.php:34
+#: elementor/widgets/class-testimonial-one-elementor-widget.php:35
+#: elementor/widgets/class-testimonial-three-elementor-widget.php:34
+#: elementor/widgets/class-testimonial-two-elementor-widget.php:34
+msgid "Header Settings"
+msgstr ""
+
+#: elementor/widgets/class-destination-with-slider-one-elementor-widget.php:42
+#: elementor/widgets/class-testimonial-one-elementor-widget.php:43
+msgid "Show Heading Title"
+msgstr ""
+
+#: elementor/widgets/class-destination-with-slider-one-elementor-widget.php:53
+#: elementor/widgets/class-testimonial-one-elementor-widget.php:54
+msgid "Show Heading Description"
+msgstr ""
+
+#: elementor/widgets/class-destination-with-slider-one-elementor-widget.php:65
+#: elementor/widgets/class-slider-four-elementor-widget.php:116
+#: elementor/widgets/class-slider-three-elementor-widget.php:74
+#: elementor/widgets/class-testimonial-one-elementor-widget.php:66
+#: elementor/widgets/class-testimonial-two-elementor-widget.php:100
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:95
+msgid "Show Navigation (prev/next)"
+msgstr ""
+
+#: elementor/widgets/class-destination-with-slider-one-elementor-widget.php:77
+#: elementor/widgets/class-destination-with-slider-one-elementor-widget.php:176
+#: elementor/widgets/class-testimonial-one-elementor-widget.php:79
+#: elementor/widgets/class-testimonial-one-elementor-widget.php:240
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:269
+msgid "Heading Title"
+msgstr ""
+
+#: elementor/widgets/class-destination-with-slider-one-elementor-widget.php:79
+msgid "Explore Top Destination"
+msgstr ""
+
+#: elementor/widgets/class-destination-with-slider-one-elementor-widget.php:87
+#: elementor/widgets/class-destination-with-slider-one-elementor-widget.php:230
+#: elementor/widgets/class-testimonial-one-elementor-widget.php:89
+#: elementor/widgets/class-testimonial-one-elementor-widget.php:274
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:85
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:324
+msgid "Heading Description"
+msgstr ""
+
+#: elementor/widgets/class-destination-with-slider-one-elementor-widget.php:89
+#: elementor/widgets/class-testimonial-one-elementor-widget.php:91
+#: elementor/widgets/class-testimonial-two-elementor-widget.php:135
+msgid ""
+"Duis rutrum nisl urna. Maecenas vel libero faucibus nisi venenatis hendrerit "
+"a id lectus. Suspendissendt blandit interdum. Sed pellentesque at nunc eget "
+"consectetur."
+msgstr ""
+
+#: elementor/widgets/class-destination-with-slider-one-elementor-widget.php:283
+#: elementor/widgets/class-testimonial-one-elementor-widget.php:307
+#: elementor/widgets/class-testimonial-two-elementor-widget.php:479
+msgid "Navigation (prev/next)"
+msgstr ""
+
+#: elementor/widgets/class-destination-with-slider-one-elementor-widget.php:293
+#: elementor/widgets/class-newsletter-one-elementor-widget.php:363
+#: elementor/widgets/class-slider-four-elementor-widget.php:478
+#: elementor/widgets/class-slider-three-elementor-widget.php:607
+#: elementor/widgets/class-slider-two-elementor-widget.php:249
+#: elementor/widgets/class-testimonial-one-elementor-widget.php:318
+#: elementor/widgets/class-tour-guides-one-elementor-widget.php:256
+#: elementor/widgets/class-tour-guides-three-elementor-widget.php:330
+#: elementor/widgets/class-tour-guides-two-elementor-widget.php:367
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:767
+msgid "Icon Color"
+msgstr ""
+
+#: elementor/widgets/class-destination-with-slider-two-elementor-widget.php:21
+msgid "TX Destination With Slider Two"
+msgstr ""
+
+#: elementor/widgets/class-destination-with-slider-two-elementor-widget.php:46
+#: elementor/widgets/class-slider-one-elementor-widget.php:60
+msgid "Show Pagination Bullet"
+msgstr ""
+
+#: elementor/widgets/class-destination-with-slider-two-elementor-widget.php:180
+msgid "Border Color (Divider)"
+msgstr ""
+
+#: elementor/widgets/class-destination-with-slider-two-elementor-widget.php:194
+#: elementor/widgets/class-slider-one-elementor-widget.php:643
+msgid "Pagination Bullet"
+msgstr ""
+
+#: elementor/widgets/class-faq-elementor-widget.php:18
+msgid "TX Faq"
+msgstr ""
+
+#: elementor/widgets/class-faq-elementor-widget.php:43
+#: elementor/widgets/class-heading-elementor-widget.php:100
+#: elementor/widgets/class-newsletter-two-elementor-widget.php:42
+#: elementor/widgets/class-why-we-one-elementor-widget.php:112
+#: elementor/widgets/class-why-we-two-elementor-widget.php:64
+msgid "Enter your title"
+msgstr ""
+
+#: elementor/widgets/class-faq-elementor-widget.php:44
+msgid "Frequently <span>Asked</span> Question"
+msgstr ""
+
+#: elementor/widgets/class-faq-elementor-widget.php:54
+msgid "Faqs"
+msgstr ""
+
+#: elementor/widgets/class-faq-elementor-widget.php:62
+msgid "Faq Title"
+msgstr ""
+
+#: elementor/widgets/class-faq-elementor-widget.php:64
+#: elementor/widgets/class-why-we-one-elementor-widget.php:132
+#: elementor/widgets/class-why-we-two-elementor-widget.php:84
+msgid "Type faq title"
+msgstr ""
+
+#: elementor/widgets/class-faq-elementor-widget.php:71
+msgid "Faq Description"
+msgstr ""
+
+#: elementor/widgets/class-faq-elementor-widget.php:73
+#: elementor/widgets/class-why-we-one-elementor-widget.php:141
+#: elementor/widgets/class-why-we-two-elementor-widget.php:93
+msgid "Type faq description"
+msgstr ""
+
+#: elementor/widgets/class-faq-elementor-widget.php:80
+msgid "Faq Items"
+msgstr ""
+
+#: elementor/widgets/class-faq-elementor-widget.php:108
+msgid "FAQ Form"
+msgstr ""
+
+#: elementor/widgets/class-faq-elementor-widget.php:115
+msgid "Form Shortcode"
+msgstr ""
+
+#: elementor/widgets/class-faq-elementor-widget.php:134
+#: elementor/widgets/class-faq-elementor-widget.php:173
+#: elementor/widgets/class-why-we-one-elementor-widget.php:250
+#: elementor/widgets/class-why-we-two-elementor-widget.php:232
+msgid "Title Color"
+msgstr ""
+
+#: elementor/widgets/class-faq-elementor-widget.php:145
+#: elementor/widgets/class-newsletter-two-elementor-widget.php:219
+#: elementor/widgets/class-newsletter-two-elementor-widget.php:471
+#: elementor/widgets/class-why-we-one-elementor-widget.php:195
+#: elementor/widgets/class-why-we-two-elementor-widget.php:176
+msgid "Inner Title Color"
+msgstr ""
+
+#: elementor/widgets/class-faq-elementor-widget.php:184
+msgid "Title Background Color"
+msgstr ""
+
+#: elementor/widgets/class-faq-elementor-widget.php:212
+#: elementor/widgets/class-why-we-one-elementor-widget.php:276
+#: elementor/widgets/class-why-we-two-elementor-widget.php:259
+msgid "Description Color"
+msgstr ""
+
+#: elementor/widgets/class-faq-elementor-widget.php:223
+msgid "Description Background Color"
+msgstr ""
+
+#: elementor/widgets/class-featured-destination-elementor-widget.php:18
+msgid "TX Featured Destination"
+msgstr ""
+
+#: elementor/widgets/class-gallery-elementor-widget.php:19
+msgid "TX Gallery"
+msgstr ""
+
+#: elementor/widgets/class-gallery-elementor-widget.php:56
+msgid "Add Images"
+msgstr ""
+
+#: elementor/widgets/class-heading-elementor-widget.php:18
+msgid "TX Heading"
+msgstr ""
+
+#: elementor/widgets/class-heading-elementor-widget.php:72
+#: elementor/widgets/class-heading-elementor-widget.php:150
+msgid "Subtitle"
+msgstr ""
+
+#: elementor/widgets/class-heading-elementor-widget.php:81
+msgid "Enter your subtitle"
+msgstr ""
+
+#: elementor/widgets/class-heading-elementor-widget.php:82
+msgid "This is subtitle element"
+msgstr ""
+
+#: elementor/widgets/class-heading-elementor-widget.php:92
+#: elementor/widgets/class-heading-elementor-widget.php:98
+#: elementor/widgets/class-heading-elementor-widget.php:201
+#: elementor/widgets/class-package-by-discount-elementor-widget.php:347
+#: elementor/widgets/class-slider-four-elementor-widget.php:155
+#: elementor/widgets/class-slider-four-elementor-widget.php:266
+#: elementor/widgets/class-slider-four-elementor-widget.php:352
+#: elementor/widgets/class-slider-one-elementor-widget.php:106
+#: elementor/widgets/class-slider-one-elementor-widget.php:222
+#: elementor/widgets/class-slider-one-elementor-widget.php:336
+#: elementor/widgets/class-slider-three-elementor-widget.php:120
+#: elementor/widgets/class-slider-three-elementor-widget.php:370
+#: elementor/widgets/class-slider-three-elementor-widget.php:486
+#: elementor/widgets/class-why-we-one-elementor-widget.php:110
+#: elementor/widgets/class-why-we-one-elementor-widget.php:177
+#: elementor/widgets/class-why-we-two-elementor-widget.php:62
+#: elementor/widgets/class-why-we-two-elementor-widget.php:158
+msgid "Main Title"
+msgstr ""
+
+#: elementor/widgets/class-heading-elementor-widget.php:101
+msgid "This is main title element"
+msgstr ""
+
+#: elementor/widgets/class-heading-elementor-widget.php:108
+msgid "HTML Tag"
+msgstr ""
+
+#: elementor/widgets/class-heading-elementor-widget.php:111
+msgid "H1"
+msgstr ""
+
+#: elementor/widgets/class-heading-elementor-widget.php:112
+msgid "H2"
+msgstr ""
+
+#: elementor/widgets/class-heading-elementor-widget.php:113
+msgid "H3"
+msgstr ""
+
+#: elementor/widgets/class-heading-elementor-widget.php:114
+msgid "H4"
+msgstr ""
+
+#: elementor/widgets/class-heading-elementor-widget.php:115
+msgid "H5"
+msgstr ""
+
+#: elementor/widgets/class-heading-elementor-widget.php:116
+msgid "H6"
+msgstr ""
+
+#: elementor/widgets/class-heading-elementor-widget.php:117
+msgid "div"
+msgstr ""
+
+#: elementor/widgets/class-heading-elementor-widget.php:118
+msgid "span"
+msgstr ""
+
+#: elementor/widgets/class-heading-elementor-widget.php:119
+msgid "p"
+msgstr ""
+
+#: elementor/widgets/class-heading-elementor-widget.php:139
+#: elementor/widgets/class-newsletter-two-elementor-widget.php:52
+msgid "Enter your description"
+msgstr ""
+
+#: elementor/widgets/class-heading-elementor-widget.php:140
+msgid "This is description element"
+msgstr ""
+
+#: elementor/widgets/class-hotspot-elementor-widget.php:19
+msgid "TX Hot spot"
+msgstr ""
+
+#: elementor/widgets/class-hotspot-elementor-widget.php:46
+msgid "Locations"
+msgstr ""
+
+#: elementor/widgets/class-hotspot-elementor-widget.php:48
+msgid "traditional"
+msgstr ""
+
+#: elementor/widgets/class-hotspot-elementor-widget.php:68
+msgid "Horizontal"
+msgstr ""
+
+#: elementor/widgets/class-hotspot-elementor-widget.php:90
+msgid "Vertical"
+msgstr ""
+
+#: elementor/widgets/class-hotspot-elementor-widget.php:117
+#: elementor/widgets/class-hotspot-elementor-widget.php:205
+msgid "Location Name"
+msgstr ""
+
+#: elementor/widgets/class-hotspot-elementor-widget.php:119
+msgid "China"
+msgstr ""
+
+#: elementor/widgets/class-hotspot-elementor-widget.php:129
+msgid ""
+"Sed rhoncus eros eu est faucibuses rhoncus. In lobortis, ex sit ametend "
+"ultricies blandit, dui arcu conguepor urna eu ultricies metus."
+msgstr ""
+
+#: elementor/widgets/class-hotspot-elementor-widget.php:137
+msgid "Choose Icon"
+msgstr ""
+
+#: elementor/widgets/class-hotspot-elementor-widget.php:150
+msgid "Locations List"
+msgstr ""
+
+#: elementor/widgets/class-newsletter-one-elementor-widget.php:19
+msgid "TX NewsLetter One"
+msgstr ""
+
+#: elementor/widgets/class-newsletter-one-elementor-widget.php:48
+msgid "Get 20% OFF Your First"
+msgstr ""
+
+#: elementor/widgets/class-newsletter-one-elementor-widget.php:68
+msgid ""
+"Don’t Wanna Miss Somethings? Subscribe Right Now & Get The Special Discount "
+"& Monthly Newsletter."
+msgstr ""
+
+#: elementor/widgets/class-newsletter-one-elementor-widget.php:97
+msgid "Feature Items"
+msgstr ""
+
+#: elementor/widgets/class-newsletter-one-elementor-widget.php:120
+#: elementor/widgets/class-why-we-one-elementor-widget.php:121
+#: elementor/widgets/class-why-we-two-elementor-widget.php:73
+msgid "Number"
+msgstr ""
+
+#: elementor/widgets/class-newsletter-one-elementor-widget.php:122
+msgid "500"
+msgstr ""
+
+#: elementor/widgets/class-newsletter-one-elementor-widget.php:123
+msgid "Type your feature number here"
+msgstr ""
+
+#: elementor/widgets/class-newsletter-one-elementor-widget.php:131
+#: elementor/widgets/class-newsletter-one-elementor-widget.php:454
+msgid "Feature Name"
+msgstr ""
+
+#: elementor/widgets/class-newsletter-one-elementor-widget.php:133
+#: elementor/widgets/class-newsletter-one-elementor-widget.php:147
+msgid "Awesome Tour"
+msgstr ""
+
+#: elementor/widgets/class-newsletter-one-elementor-widget.php:134
+msgid "Type your feature name here"
+msgstr ""
+
+#: elementor/widgets/class-newsletter-one-elementor-widget.php:142
+msgid "Feature Lists"
+msgstr ""
+
+#: elementor/widgets/class-newsletter-one-elementor-widget.php:175
+#: elementor/widgets/class-testimonial-one-elementor-widget.php:229
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:66
+msgid "Background (Color/Image)"
+msgstr ""
+
+#: elementor/widgets/class-newsletter-one-elementor-widget.php:242
+msgid "Stroke Text"
+msgstr ""
+
+#: elementor/widgets/class-newsletter-one-elementor-widget.php:321
+msgid "Feature Icon & SVG"
+msgstr ""
+
+#: elementor/widgets/class-newsletter-one-elementor-widget.php:329
+msgid "SVG Color"
+msgstr ""
+
+#: elementor/widgets/class-newsletter-one-elementor-widget.php:340
+msgid "SVG Size"
+msgstr ""
+
+#: elementor/widgets/class-newsletter-one-elementor-widget.php:374
+msgid "Icon Size"
+msgstr ""
+
+#: elementor/widgets/class-newsletter-one-elementor-widget.php:399
+msgid "Feature Number"
+msgstr ""
+
+#: elementor/widgets/class-newsletter-one-elementor-widget.php:504
+msgid "Feature Card"
+msgstr ""
+
+#: elementor/widgets/class-newsletter-two-elementor-widget.php:18
+msgid "TX Newslatter Two"
+msgstr ""
+
+#: elementor/widgets/class-newsletter-two-elementor-widget.php:34
+msgid "Left Content"
+msgstr ""
+
+#: elementor/widgets/class-newsletter-two-elementor-widget.php:43
+msgid "Get 10% Off On <br> <span>Family & Group</span> Tour"
+msgstr ""
+
+#: elementor/widgets/class-newsletter-two-elementor-widget.php:53
+#: elementor/widgets/class-newsletter-two-elementor-widget.php:143
+msgid ""
+"Sign up to receive the best offers on promotion and coupons. Don’t worry! "
+"It’s not Spam"
+msgstr ""
+
+#: elementor/widgets/class-newsletter-two-elementor-widget.php:62
+#: elementor/widgets/class-slider-four-elementor-widget.php:186
+#: elementor/widgets/class-slider-four-elementor-widget.php:297
+#: elementor/widgets/class-slider-one-elementor-widget.php:137
+#: elementor/widgets/class-slider-one-elementor-widget.php:253
+#: elementor/widgets/class-slider-three-elementor-widget.php:151
+#: elementor/widgets/class-slider-three-elementor-widget.php:401
+msgid "Explore Now"
+msgstr ""
+
+#: elementor/widgets/class-newsletter-two-elementor-widget.php:69
+#: elementor/widgets/class-slider-four-elementor-widget.php:193
+#: elementor/widgets/class-slider-four-elementor-widget.php:304
+#: elementor/widgets/class-slider-one-elementor-widget.php:144
+#: elementor/widgets/class-slider-one-elementor-widget.php:260
+#: elementor/widgets/class-slider-three-elementor-widget.php:158
+#: elementor/widgets/class-slider-three-elementor-widget.php:408
+#: elementor/widgets/class-slider-two-elementor-widget.php:153
+#: elementor/widgets/class-slider-two-elementor-widget.php:186
+#: elementor/widgets/class-tour-guides-two-elementor-widget.php:104
+msgid "Link"
+msgstr ""
+
+#: elementor/widgets/class-newsletter-two-elementor-widget.php:123
+msgid "Right Content"
+msgstr ""
+
+#: elementor/widgets/class-newsletter-two-elementor-widget.php:132
+msgid "Enter subscription text"
+msgstr ""
+
+#: elementor/widgets/class-newsletter-two-elementor-widget.php:133
+msgid "SUBSCRIBE OUR <span>NEWSLETTER<span>"
+msgstr ""
+
+#: elementor/widgets/class-newsletter-two-elementor-widget.php:142
+msgid "Enter your subscription description"
+msgstr ""
+
+#: elementor/widgets/class-newsletter-two-elementor-widget.php:159
+msgid "Newslatter Shortcode"
+msgstr ""
+
+#: elementor/widgets/class-newsletter-two-elementor-widget.php:161
+msgid "Enter your newslatter shortcode"
+msgstr ""
+
+#: elementor/widgets/class-newsletter-two-elementor-widget.php:201
+msgid "Left Title"
+msgstr ""
+
+#: elementor/widgets/class-newsletter-two-elementor-widget.php:249
+msgid "Left Description"
+msgstr ""
+
+#: elementor/widgets/class-newsletter-two-elementor-widget.php:285
+msgid "Left Button"
+msgstr ""
+
+#: elementor/widgets/class-newsletter-two-elementor-widget.php:454
+msgid "Right Title"
+msgstr ""
+
+#: elementor/widgets/class-newsletter-two-elementor-widget.php:499
+msgid "Right Description"
+msgstr ""
+
+#: elementor/widgets/class-offer-tour-package-elementor-widget.php:21
+msgid "TX Offer Package"
+msgstr ""
+
+#: elementor/widgets/class-offer-tour-package-elementor-widget.php:46
+#: elementor/widgets/class-popular-tour-package-elementor-widget.php:46
+#: elementor/widgets/class-turio-package-by-destination-elementor-widget.php:49
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:46
+msgid "Select Style"
+msgstr ""
+
+#: elementor/widgets/class-offer-tour-package-elementor-widget.php:50
+#: elementor/widgets/class-popular-tour-package-elementor-widget.php:50
+#: elementor/widgets/class-turio-package-by-destination-elementor-widget.php:53
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:50
+msgid "Style One"
+msgstr ""
+
+#: elementor/widgets/class-offer-tour-package-elementor-widget.php:51
+#: elementor/widgets/class-popular-tour-package-elementor-widget.php:51
+#: elementor/widgets/class-turio-package-by-destination-elementor-widget.php:54
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:51
+msgid "Style Two"
+msgstr ""
+
+#: elementor/widgets/class-offer-tour-package-elementor-widget.php:71
+#: elementor/widgets/class-package-by-discount-elementor-widget.php:59
+#: elementor/widgets/class-popular-tour-package-elementor-widget.php:71
+#: elementor/widgets/class-turio-package-by-destination-elementor-widget.php:75
+#: elementor/widgets/class-turio-single-package-elementor-widget.php:60
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:106
+msgid "Show Duration"
+msgstr ""
+
+#: elementor/widgets/class-offer-tour-package-elementor-widget.php:82
+#: elementor/widgets/class-package-by-discount-elementor-widget.php:70
+#: elementor/widgets/class-popular-tour-package-elementor-widget.php:82
+#: elementor/widgets/class-turio-package-by-destination-elementor-widget.php:86
+#: elementor/widgets/class-turio-single-package-elementor-widget.php:71
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:118
+msgid "Show Duration Icon"
+msgstr ""
+
+#: elementor/widgets/class-offer-tour-package-elementor-widget.php:96
+#: elementor/widgets/class-package-by-discount-elementor-widget.php:84
+#: elementor/widgets/class-popular-tour-package-elementor-widget.php:96
+#: elementor/widgets/class-turio-package-by-destination-elementor-widget.php:100
+#: elementor/widgets/class-turio-single-package-elementor-widget.php:85
+msgid "Show Button Arrow Icon"
+msgstr ""
+
+#: elementor/widgets/class-offer-tour-package-elementor-widget.php:109
+#: elementor/widgets/class-package-by-discount-elementor-widget.php:97
+#: elementor/widgets/class-popular-tour-package-elementor-widget.php:109
+#: elementor/widgets/class-turio-package-by-destination-elementor-widget.php:116
+#: elementor/widgets/class-turio-single-package-elementor-widget.php:109
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:135
+msgid "Book Now"
+msgstr ""
+
+#: elementor/widgets/class-offer-tour-package-elementor-widget.php:121
+#: elementor/widgets/class-offer-tour-package-elementor-widget.php:195
+#: elementor/widgets/class-package-by-discount-elementor-widget.php:109
+#: elementor/widgets/class-package-by-discount-elementor-widget.php:183
+msgid "10%"
+msgstr ""
+
+#: elementor/widgets/class-offer-tour-package-elementor-widget.php:130
+#: elementor/widgets/class-package-by-discount-elementor-widget.php:118
+#: elementor/widgets/class-popular-tour-package-elementor-widget.php:119
+#: elementor/widgets/class-turio-single-package-elementor-widget.php:96
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:145
+msgid "Select Tour"
+msgstr ""
+
+#: elementor/widgets/class-offer-tour-package-elementor-widget.php:141
+#: elementor/widgets/class-package-by-discount-elementor-widget.php:129
+#: elementor/widgets/class-popular-tour-package-elementor-widget.php:130
+#: elementor/widgets/class-turio-package-by-destination-elementor-widget.php:138
+#: elementor/widgets/class-turio-single-package-elementor-widget.php:133
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:156
+msgid "Post Per Page"
+msgstr ""
+
+#: elementor/widgets/class-offer-tour-package-elementor-widget.php:183
+#: elementor/widgets/class-offer-tour-package-elementor-widget.php:215
+#: elementor/widgets/class-package-by-discount-elementor-widget.php:171
+#: elementor/widgets/class-package-by-discount-elementor-widget.php:203
+msgid "Discounts"
+msgstr ""
+
+#: elementor/widgets/class-offer-tour-package-elementor-widget.php:190
+#: elementor/widgets/class-package-by-discount-elementor-widget.php:178
+msgid "Discounts List"
+msgstr ""
+
+#: elementor/widgets/class-offer-tour-package-elementor-widget.php:198
+#: elementor/widgets/class-package-by-discount-elementor-widget.php:186
+msgid "20%"
+msgstr ""
+
+#: elementor/widgets/class-offer-tour-package-elementor-widget.php:201
+#: elementor/widgets/class-package-by-discount-elementor-widget.php:189
+msgid "30%"
+msgstr ""
+
+#: elementor/widgets/class-offer-tour-package-elementor-widget.php:282
+#: elementor/widgets/class-package-by-discount-elementor-widget.php:267
+#: elementor/widgets/class-package-by-discount-elementor-widget.php:521
+#: library/codestar-framework/fields/link_color/link_color.php:38
+msgid "Active"
+msgstr ""
+
+#: elementor/widgets/class-offer-tour-package-elementor-widget.php:301
+#: elementor/widgets/class-package-by-discount-elementor-widget.php:285
+msgid "Border color"
+msgstr ""
+
+#: elementor/widgets/class-offer-tour-package-elementor-widget.php:419
+#: elementor/widgets/class-package-by-discount-elementor-widget.php:378
+#: elementor/widgets/class-popular-tour-package-elementor-widget.php:263
+#: elementor/widgets/class-search-elementor-widget.php:333
+#: elementor/widgets/class-slider-two-elementor-widget.php:804
+#: elementor/widgets/class-turio-package-by-destination-elementor-widget.php:215
+#: elementor/widgets/class-turio-package-by-destination-elementor-widget.php:383
+#: elementor/widgets/class-turio-single-package-elementor-widget.php:189
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:430
+msgid "Duration"
+msgstr ""
+
+#: elementor/widgets/class-offer-tour-package-elementor-widget.php:678
+#: elementor/widgets/class-package-by-discount-elementor-widget.php:592
+#: elementor/widgets/class-popular-tour-package-elementor-widget.php:535
+#: elementor/widgets/class-slider-two-elementor-widget.php:104
+#: elementor/widgets/class-slider-two-elementor-widget.php:368
+#: elementor/widgets/class-turio-package-by-destination-elementor-widget.php:615
+#: elementor/widgets/class-turio-package-by-destination-elementor-widget.php:645
+#: elementor/widgets/class-turio-single-package-elementor-widget.php:496
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:698
+msgid "Price"
+msgstr ""
+
+#: elementor/widgets/class-offer-tour-package-elementor-widget.php:708
+#: elementor/widgets/class-package-by-discount-elementor-widget.php:621
+#: elementor/widgets/class-popular-tour-package-elementor-widget.php:564
+#: elementor/widgets/class-turio-package-by-destination-elementor-widget.php:730
+#: elementor/widgets/class-turio-single-package-elementor-widget.php:525
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:727
+msgid "Price Type"
+msgstr ""
+
+#: elementor/widgets/class-package-by-discount-elementor-widget.php:21
+msgid "TX Package By Discount"
+msgstr ""
+
+#: elementor/widgets/class-popular-tour-package-elementor-widget.php:21
+msgid "TX Popular Package"
+msgstr ""
+
+#: elementor/widgets/class-search-elementor-widget.php:19
+msgid "TX Package Search"
+msgstr ""
+
+#: elementor/widgets/class-search-elementor-widget.php:47
+#: elementor/widgets/class-search-elementor-widget.php:353
+#: elementor/widgets/class-slider-two-elementor-widget.php:824
+msgid "Find Now"
+msgstr ""
+
+#: elementor/widgets/class-search-elementor-widget.php:279
+#: elementor/widgets/class-slider-two-elementor-widget.php:750
+msgid "Where Are You Going?"
+msgstr ""
+
+#: elementor/widgets/class-search-elementor-widget.php:315
+#: elementor/widgets/class-slider-two-elementor-widget.php:786
+msgid "All Activity"
+msgstr ""
+
+#: elementor/widgets/class-search-elementor-widget.php:319
+#: elementor/widgets/class-slider-two-elementor-widget.php:790
+#: elementor/widgets/class-turio-package-by-destination-elementor-widget.php:837
+#: elementor/widgets/class-turio-single-package-elementor-widget.php:621
+#, php-format
+msgid "%s"
+msgstr ""
+
+#: elementor/widgets/class-search-elementor-widget.php:344
+#: elementor/widgets/class-slider-two-elementor-widget.php:815
+msgid "Journy Date"
+msgstr ""
+
+#: elementor/widgets/class-slider-four-elementor-widget.php:21
+msgid "TX Slider Four"
+msgstr ""
+
+#: elementor/widgets/class-slider-four-elementor-widget.php:48
+#: elementor/widgets/class-slider-one-elementor-widget.php:48
+#: elementor/widgets/class-slider-three-elementor-widget.php:48
+msgid "Select Image or Video"
+msgstr ""
+
+#: elementor/widgets/class-slider-four-elementor-widget.php:52
+#: elementor/widgets/class-slider-one-elementor-widget.php:52
+#: elementor/widgets/class-slider-three-elementor-widget.php:52
+msgid "Video"
+msgstr ""
+
+#: elementor/widgets/class-slider-four-elementor-widget.php:60
+#: elementor/widgets/class-slider-three-elementor-widget.php:60
+msgid "Show Plane Icon"
+msgstr ""
+
+#: elementor/widgets/class-slider-four-elementor-widget.php:74
+msgid "Show Star Icon 1"
+msgstr ""
+
+#: elementor/widgets/class-slider-four-elementor-widget.php:88
+msgid "Show Star Icon 2"
+msgstr ""
+
+#: elementor/widgets/class-slider-four-elementor-widget.php:102
+msgid "Show Star Icon 3"
+msgstr ""
+
+#: elementor/widgets/class-slider-four-elementor-widget.php:131
+msgid "Slider Section"
+msgstr ""
+
+#: elementor/widgets/class-slider-four-elementor-widget.php:157
+#: elementor/widgets/class-slider-four-elementor-widget.php:213
+#: elementor/widgets/class-slider-four-elementor-widget.php:217
+msgid "ENJOY YOUR HOLIDAYS WITH TRAVEL"
+msgstr ""
+
+#: elementor/widgets/class-slider-four-elementor-widget.php:167
+msgid ""
+"A charitable organization or charity is an organization whose primary "
+"objectives are philanthr"
+msgstr ""
+
+#: elementor/widgets/class-slider-four-elementor-widget.php:184
+#: elementor/widgets/class-slider-four-elementor-widget.php:295
+#: elementor/widgets/class-slider-one-elementor-widget.php:135
+#: elementor/widgets/class-slider-one-elementor-widget.php:251
+#: elementor/widgets/class-slider-three-elementor-widget.php:149
+#: elementor/widgets/class-slider-three-elementor-widget.php:399
+#: elementor/widgets/class-slider-two-elementor-widget.php:144
+#: elementor/widgets/class-slider-two-elementor-widget.php:177
+msgid "Text"
+msgstr ""
+
+#: elementor/widgets/class-slider-four-elementor-widget.php:208
+#: elementor/widgets/class-slider-one-elementor-widget.php:76
+#: elementor/widgets/class-slider-one-elementor-widget.php:159
+#: elementor/widgets/class-slider-three-elementor-widget.php:89
+#: elementor/widgets/class-slider-three-elementor-widget.php:173
+msgid "Slider Items"
+msgstr ""
+
+#: elementor/widgets/class-slider-four-elementor-widget.php:214
+#: elementor/widgets/class-slider-four-elementor-widget.php:218
+#: elementor/widgets/class-slider-three-elementor-widget.php:179
+#: elementor/widgets/class-slider-three-elementor-widget.php:183
+msgid "Item content. Click the edit button to change this text."
+msgstr ""
+
+#: elementor/widgets/class-slider-four-elementor-widget.php:231
+#: elementor/widgets/class-slider-one-elementor-widget.php:181
+#: elementor/widgets/class-slider-three-elementor-widget.php:326
+msgid "Video Section"
+msgstr ""
+
+#: elementor/widgets/class-slider-four-elementor-widget.php:242
+#: elementor/widgets/class-slider-one-elementor-widget.php:192
+#: elementor/widgets/class-slider-three-elementor-widget.php:337
+msgid "Choose Video"
+msgstr ""
+
+#: elementor/widgets/class-slider-four-elementor-widget.php:252
+#: elementor/widgets/class-slider-one-elementor-widget.php:199
+#: elementor/widgets/class-slider-three-elementor-widget.php:347
+msgid "Muted"
+msgstr ""
+
+#: elementor/widgets/class-slider-four-elementor-widget.php:254
+#: elementor/widgets/class-slider-one-elementor-widget.php:201
+#: elementor/widgets/class-slider-three-elementor-widget.php:349
+#: library/codestar-framework/fields/switcher/switcher.php:20
+msgid "On"
+msgstr ""
+
+#: elementor/widgets/class-slider-four-elementor-widget.php:255
+#: elementor/widgets/class-slider-one-elementor-widget.php:202
+#: elementor/widgets/class-slider-three-elementor-widget.php:350
+#: library/codestar-framework/fields/switcher/switcher.php:21
+msgid "Off"
+msgstr ""
+
+#: elementor/widgets/class-slider-four-elementor-widget.php:268
+#: elementor/widgets/class-slider-one-elementor-widget.php:108
+#: elementor/widgets/class-slider-one-elementor-widget.php:224
+#: elementor/widgets/class-slider-three-elementor-widget.php:372
+msgid "Move The Earth"
+msgstr ""
+
+#: elementor/widgets/class-slider-four-elementor-widget.php:278
+#: elementor/widgets/class-slider-one-elementor-widget.php:118
+#: elementor/widgets/class-slider-one-elementor-widget.php:234
+#: elementor/widgets/class-slider-three-elementor-widget.php:382
+#: elementor/widgets/class-slider-two-elementor-widget.php:116
+msgid ""
+"Sed convallis sit amet leo quis feugiat. Nunc interdum mollis facilisis. "
+"feugi Donec id the urna aliquet, suscipit turpis ut Donec id urna aliquet, "
+"suscipit turpis ut, facilisis purus.Sed convallis sit amet leo quis ."
+msgstr ""
+
+#: elementor/widgets/class-slider-four-elementor-widget.php:468
+#: elementor/widgets/class-slider-three-elementor-widget.php:597
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:757
+msgid "Navigation (Prev/Next)"
+msgstr ""
+
+#: elementor/widgets/class-slider-four-elementor-widget.php:517
+#: elementor/widgets/class-slider-three-elementor-widget.php:646
+#: elementor/widgets/class-testimonial-one-elementor-widget.php:342
+msgid "Hover Icon Color"
+msgstr ""
+
+#: elementor/widgets/class-slider-four-elementor-widget.php:529
+#: elementor/widgets/class-slider-three-elementor-widget.php:658
+msgid "Hover Border Color"
+msgstr ""
+
+#: elementor/widgets/class-slider-four-elementor-widget.php:541
+#: elementor/widgets/class-slider-three-elementor-widget.php:670
+#: elementor/widgets/class-testimonial-one-elementor-widget.php:352
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:872
+msgid "Hover Background Color"
+msgstr ""
+
+#: elementor/widgets/class-slider-one-elementor-widget.php:21
+msgid "TX Slider One"
+msgstr ""
+
+#: elementor/widgets/class-slider-one-elementor-widget.php:97
+#: elementor/widgets/class-slider-one-elementor-widget.php:213
+#: elementor/widgets/class-slider-one-elementor-widget.php:278
+#: elementor/widgets/class-slider-three-elementor-widget.php:111
+#: elementor/widgets/class-slider-three-elementor-widget.php:361
+#: elementor/widgets/class-slider-three-elementor-widget.php:427
+msgid "Title Tag"
+msgstr ""
+
+#: elementor/widgets/class-slider-one-elementor-widget.php:99
+#: elementor/widgets/class-slider-one-elementor-widget.php:215
+#: elementor/widgets/class-slider-three-elementor-widget.php:363
+msgid "Adventure Tour"
+msgstr ""
+
+#: elementor/widgets/class-slider-one-elementor-widget.php:355
+#: elementor/widgets/class-slider-two-elementor-widget.php:322
+msgid "Color Two"
+msgstr ""
+
+#: elementor/widgets/class-slider-three-elementor-widget.php:21
+msgid "TX Slider Three"
+msgstr ""
+
+#: elementor/widgets/class-slider-three-elementor-widget.php:113
+msgid "Wellcome To Turio"
+msgstr ""
+
+#: elementor/widgets/class-slider-three-elementor-widget.php:122
+msgid "Enjoy Your New Adventure"
+msgstr ""
+
+#: elementor/widgets/class-slider-three-elementor-widget.php:132
+msgid ""
+"Sed convallis sit amet leo quis feugiat. Nunc interdum mollis facilisis. "
+"feugi Dthreec id the urna aliquet, suscipit turpis ut Dthreec id urna "
+"aliquet, suscipit turpis ut, facilisis purus.Sed convallis sit amet leo "
+"quis ."
+msgstr ""
+
+#: elementor/widgets/class-slider-three-elementor-widget.php:178
+#: elementor/widgets/class-slider-three-elementor-widget.php:182
+msgid "Wellcome To TuorX Pro"
+msgstr ""
+
+#: elementor/widgets/class-slider-three-elementor-widget.php:197
+msgid "Social Icon Link"
+msgstr ""
+
+#: elementor/widgets/class-slider-three-elementor-widget.php:209
+msgid "Facebook Link"
+msgstr ""
+
+#: elementor/widgets/class-slider-three-elementor-widget.php:226
+msgid "Instagram Link"
+msgstr ""
+
+#: elementor/widgets/class-slider-three-elementor-widget.php:243
+msgid "Linkedin Link"
+msgstr ""
+
+#: elementor/widgets/class-slider-three-elementor-widget.php:260
+msgid "Twitter Link"
+msgstr ""
+
+#: elementor/widgets/class-slider-three-elementor-widget.php:276
+msgid "Pinterest Link"
+msgstr ""
+
+#: elementor/widgets/class-slider-three-elementor-widget.php:292
+msgid "Youtube Link"
+msgstr ""
+
+#: elementor/widgets/class-slider-three-elementor-widget.php:308
+msgid "Google Plus Link"
+msgstr ""
+
+#: elementor/widgets/class-slider-three-elementor-widget.php:902
+#: elementor/widgets/class-tour-guides-one-elementor-widget.php:104
+#: elementor/widgets/class-tour-guides-three-elementor-widget.php:112
+#: elementor/widgets/class-tour-guides-two-elementor-widget.php:148
+msgid "Facebook"
+msgstr ""
+
+#: elementor/widgets/class-slider-three-elementor-widget.php:905
+#: elementor/widgets/class-tour-guides-one-elementor-widget.php:95
+#: elementor/widgets/class-tour-guides-three-elementor-widget.php:103
+#: elementor/widgets/class-tour-guides-two-elementor-widget.php:139
+msgid "Instagram"
+msgstr ""
+
+#: elementor/widgets/class-slider-three-elementor-widget.php:908
+msgid "Linked in"
+msgstr ""
+
+#: elementor/widgets/class-slider-three-elementor-widget.php:911
+#: elementor/widgets/class-tour-guides-one-elementor-widget.php:113
+#: elementor/widgets/class-tour-guides-three-elementor-widget.php:121
+#: elementor/widgets/class-tour-guides-two-elementor-widget.php:157
+msgid "Twitter"
+msgstr ""
+
+#: elementor/widgets/class-slider-three-elementor-widget.php:914
+msgid "Pinterest"
+msgstr ""
+
+#: elementor/widgets/class-slider-three-elementor-widget.php:917
+#: elementor/widgets/class-tour-guides-one-elementor-widget.php:131
+#: elementor/widgets/class-tour-guides-three-elementor-widget.php:147
+#: elementor/widgets/class-tour-guides-two-elementor-widget.php:183
+msgid "Youtube"
+msgstr ""
+
+#: elementor/widgets/class-slider-three-elementor-widget.php:920
+msgid "Google Plus"
+msgstr ""
+
+#: elementor/widgets/class-slider-two-elementor-widget.php:21
+msgid "Tx Slider Two"
+msgstr ""
+
+#: elementor/widgets/class-slider-two-elementor-widget.php:47
+msgid "Show Search Bar"
+msgstr ""
+
+#: elementor/widgets/class-slider-two-elementor-widget.php:58
+msgid "Show Location Icon"
+msgstr ""
+
+#: elementor/widgets/class-slider-two-elementor-widget.php:70
+msgid "Show Pagination"
+msgstr ""
+
+#: elementor/widgets/class-slider-two-elementor-widget.php:84
+#: elementor/widgets/class-slider-two-elementor-widget.php:242
+msgid "Location"
+msgstr ""
+
+#: elementor/widgets/class-slider-two-elementor-widget.php:86
+msgid "Mount Dtna, Italy"
+msgstr ""
+
+#: elementor/widgets/class-slider-two-elementor-widget.php:96
+msgid "Travel far enough, you meet YOURSELF."
+msgstr ""
+
+#: elementor/widgets/class-slider-two-elementor-widget.php:106
+msgid "$250.00 / Per Person"
+msgstr ""
+
+#: elementor/widgets/class-slider-two-elementor-widget.php:135
+msgid "Button One"
+msgstr ""
+
+#: elementor/widgets/class-slider-two-elementor-widget.php:146
+msgid "View Adventure"
+msgstr ""
+
+#: elementor/widgets/class-slider-two-elementor-widget.php:168
+msgid "Button Two"
+msgstr ""
+
+#: elementor/widgets/class-slider-two-elementor-widget.php:179
+msgid "Take A Tour"
+msgstr ""
+
+#: elementor/widgets/class-slider-two-elementor-widget.php:201
+msgid "Sliders List"
+msgstr ""
+
+#: elementor/widgets/class-testimonial-one-elementor-widget.php:18
+msgid "TX Testimonial One"
+msgstr ""
+
+#: elementor/widgets/class-testimonial-one-elementor-widget.php:81
+#: elementor/widgets/class-testimonial-two-elementor-widget.php:125
+msgid "What Our Client Say About Us"
+msgstr ""
+
+#: elementor/widgets/class-testimonial-one-elementor-widget.php:110
+#: elementor/widgets/class-testimonial-three-elementor-widget.php:53
+#: elementor/widgets/class-testimonial-two-elementor-widget.php:111
+msgid "Show Rating"
+msgstr ""
+
+#: elementor/widgets/class-testimonial-one-elementor-widget.php:121
+#: elementor/widgets/class-testimonial-three-elementor-widget.php:86
+#: elementor/widgets/class-testimonial-two-elementor-widget.php:154
+msgid "Choose Quote Icon"
+msgstr ""
+
+#: elementor/widgets/class-testimonial-one-elementor-widget.php:138
+#: elementor/widgets/class-testimonial-three-elementor-widget.php:103
+#: elementor/widgets/class-testimonial-two-elementor-widget.php:171
+msgid "Testimonial Lists"
+msgstr ""
+
+#: elementor/widgets/class-testimonial-one-elementor-widget.php:166
+#: elementor/widgets/class-testimonial-one-elementor-widget.php:464
+#: elementor/widgets/class-testimonial-three-elementor-widget.php:142
+#: elementor/widgets/class-testimonial-three-elementor-widget.php:453
+#: elementor/widgets/class-testimonial-two-elementor-widget.php:220
+#: elementor/widgets/class-testimonial-two-elementor-widget.php:656
+msgid "Rating"
+msgstr ""
+
+#: elementor/widgets/class-testimonial-one-elementor-widget.php:180
+#: elementor/widgets/class-testimonial-one-elementor-widget.php:584
+#: elementor/widgets/class-testimonial-three-elementor-widget.php:158
+#: elementor/widgets/class-testimonial-three-elementor-widget.php:420
+#: elementor/widgets/class-testimonial-two-elementor-widget.php:236
+#: elementor/widgets/class-testimonial-two-elementor-widget.php:613
+msgid "Testimonial Text"
+msgstr ""
+
+#: elementor/widgets/class-testimonial-one-elementor-widget.php:183
+#: elementor/widgets/class-testimonial-three-elementor-widget.php:161
+#: elementor/widgets/class-testimonial-two-elementor-widget.php:239
+msgid ""
+"but also the leap into electronic typesetting, remaining essentially "
+"unchanged. It was popularised in the 1960s with the release of Letraset "
+"sheets containing Lorem Ipsum passages"
+msgstr ""
+
+#: elementor/widgets/class-testimonial-one-elementor-widget.php:190
+#: elementor/widgets/class-testimonial-three-elementor-widget.php:168
+#: elementor/widgets/class-testimonial-two-elementor-widget.php:246
+msgid "Testimonial List"
+msgstr ""
+
+#: elementor/widgets/class-testimonial-one-elementor-widget.php:195
+#: elementor/widgets/class-testimonial-three-elementor-widget.php:173
+msgid "Adam Groff"
+msgstr ""
+
+#: elementor/widgets/class-testimonial-one-elementor-widget.php:198
+#: elementor/widgets/class-testimonial-three-elementor-widget.php:176
+msgid "Lilyan Danclark"
+msgstr ""
+
+#: elementor/widgets/class-testimonial-one-elementor-widget.php:199
+#: elementor/widgets/class-testimonial-three-elementor-widget.php:177
+msgid "Shwan Pull"
+msgstr ""
+
+#: elementor/widgets/class-testimonial-one-elementor-widget.php:394
+msgid "Hover Border"
+msgstr ""
+
+#: elementor/widgets/class-testimonial-one-elementor-widget.php:510
+#: elementor/widgets/class-testimonial-three-elementor-widget.php:310
+#: elementor/widgets/class-testimonial-two-elementor-widget.php:398
+msgid "Quote Icon"
+msgstr ""
+
+#: elementor/widgets/class-testimonial-one-elementor-widget.php:542
+#: elementor/widgets/class-testimonial-three-elementor-widget.php:330
+#: elementor/widgets/class-testimonial-two-elementor-widget.php:418
+msgid "Width"
+msgstr ""
+
+#: elementor/widgets/class-testimonial-three-elementor-widget.php:18
+msgid "TX Testimonial Three"
+msgstr ""
+
+#: elementor/widgets/class-testimonial-three-elementor-widget.php:42
+#: elementor/widgets/class-testimonial-two-elementor-widget.php:42
+msgid "Show Title"
+msgstr ""
+
+#: elementor/widgets/class-testimonial-three-elementor-widget.php:67
+msgid "What Our Travelar Say"
+msgstr ""
+
+#: elementor/widgets/class-testimonial-three-elementor-widget.php:111
+#: elementor/widgets/class-testimonial-two-elementor-widget.php:179
+msgid "Author Image"
+msgstr ""
+
+#: elementor/widgets/class-testimonial-three-elementor-widget.php:130
+#: elementor/widgets/class-testimonial-three-elementor-widget.php:389
+#: elementor/widgets/class-testimonial-two-elementor-widget.php:208
+#: elementor/widgets/class-testimonial-two-elementor-widget.php:572
+#: elementor/widgets/class-tour-guides-one-elementor-widget.php:74
+#: elementor/widgets/class-tour-guides-one-elementor-widget.php:207
+#: elementor/widgets/class-tour-guides-three-elementor-widget.php:81
+#: elementor/widgets/class-tour-guides-three-elementor-widget.php:272
+#: elementor/widgets/class-tour-guides-two-elementor-widget.php:93
+#: elementor/widgets/class-tour-guides-two-elementor-widget.php:308
+msgid "Designation"
+msgstr ""
+
+#: elementor/widgets/class-testimonial-three-elementor-widget.php:132
+#: elementor/widgets/class-testimonial-two-elementor-widget.php:210
+msgid "Traveler"
+msgstr ""
+
+#: elementor/widgets/class-testimonial-three-elementor-widget.php:582
+msgid "author-image"
+msgstr ""
+
+#: elementor/widgets/class-testimonial-two-elementor-widget.php:18
+msgid "TX Testimonial Two"
+msgstr ""
+
+#: elementor/widgets/class-testimonial-two-elementor-widget.php:53
+msgid "Show Description"
+msgstr ""
+
+#: elementor/widgets/class-testimonial-two-elementor-widget.php:189
+msgid "Hover Background Image"
+msgstr ""
+
+#: elementor/widgets/class-testimonial-two-elementor-widget.php:449
+msgid "Testimonial Count"
+msgstr ""
+
+#: elementor/widgets/class-tour-guides-one-elementor-widget.php:18
+msgid "TX Tour Guides One"
+msgstr ""
+
+#: elementor/widgets/class-tour-guides-one-elementor-widget.php:67
+#: elementor/widgets/class-tour-guides-three-elementor-widget.php:74
+#: elementor/widgets/class-tour-guides-two-elementor-widget.php:86
+msgid "Sakura Chen"
+msgstr ""
+
+#: elementor/widgets/class-tour-guides-one-elementor-widget.php:76
+#: elementor/widgets/class-tour-guides-three-elementor-widget.php:83
+#: elementor/widgets/class-tour-guides-two-elementor-widget.php:95
+msgid "Tour Guide"
+msgstr ""
+
+#: elementor/widgets/class-tour-guides-one-elementor-widget.php:85
+#: elementor/widgets/class-tour-guides-three-elementor-widget.php:92
+#: elementor/widgets/class-tour-guides-two-elementor-widget.php:128
+msgid "Social media"
+msgstr ""
+
+#: elementor/widgets/class-tour-guides-one-elementor-widget.php:86
+#: elementor/widgets/class-tour-guides-three-elementor-widget.php:93
+#: elementor/widgets/class-tour-guides-two-elementor-widget.php:129
+#: library/codestar-framework/fields/typography/typography.php:119
+#: library/codestar-framework/fields/typography/typography.php:132
+#: library/codestar-framework/fields/typography/typography.php:145
+#: library/codestar-framework/fields/typography/typography.php:160
+#: library/codestar-framework/fields/typography/typography.php:176
+#: library/codestar-framework/fields/typography/typography.php:189
+#: library/codestar-framework/fields/typography/typography.php:203
+#: library/codestar-framework/fields/typography/typography.php:221
+msgid "Default"
+msgstr ""
+
+#: elementor/widgets/class-tour-guides-one-elementor-widget.php:87
+#: elementor/widgets/class-tour-guides-three-elementor-widget.php:94
+#: elementor/widgets/class-tour-guides-two-elementor-widget.php:130
+msgid "Custom"
+msgstr ""
+
+#: elementor/widgets/class-tour-guides-one-elementor-widget.php:97
+#: elementor/widgets/class-tour-guides-three-elementor-widget.php:105
+#: elementor/widgets/class-tour-guides-two-elementor-widget.php:141
+msgid "https://www.instagram.com/"
+msgstr ""
+
+#: elementor/widgets/class-tour-guides-one-elementor-widget.php:106
+#: elementor/widgets/class-tour-guides-three-elementor-widget.php:114
+#: elementor/widgets/class-tour-guides-two-elementor-widget.php:150
+msgid "https://www.facebook.com/"
+msgstr ""
+
+#: elementor/widgets/class-tour-guides-one-elementor-widget.php:115
+#: elementor/widgets/class-tour-guides-three-elementor-widget.php:123
+#: elementor/widgets/class-tour-guides-two-elementor-widget.php:159
+msgid "https://twitter.com/"
+msgstr ""
+
+#: elementor/widgets/class-tour-guides-one-elementor-widget.php:122
+#: elementor/widgets/class-tour-guides-three-elementor-widget.php:130
+#: elementor/widgets/class-tour-guides-two-elementor-widget.php:166
+msgid "Linkedin"
+msgstr ""
+
+#: elementor/widgets/class-tour-guides-one-elementor-widget.php:142
+#: elementor/widgets/class-tour-guides-three-elementor-widget.php:138
+#: elementor/widgets/class-tour-guides-two-elementor-widget.php:174
+msgid "Whatsapp"
+msgstr ""
+
+#: elementor/widgets/class-tour-guides-one-elementor-widget.php:144
+#: elementor/widgets/class-tour-guides-three-elementor-widget.php:140
+#: elementor/widgets/class-tour-guides-two-elementor-widget.php:176
+msgid "https://www.whatsapp.com/"
+msgstr ""
+
+#: elementor/widgets/class-tour-guides-one-elementor-widget.php:153
+#: elementor/widgets/class-tour-guides-three-elementor-widget.php:160
+#: elementor/widgets/class-tour-guides-two-elementor-widget.php:196
+msgid "Tour Guides List"
+msgstr ""
+
+#: elementor/widgets/class-tour-guides-one-elementor-widget.php:158
+msgid "Marvin McKinney"
+msgstr ""
+
+#: elementor/widgets/class-tour-guides-one-elementor-widget.php:161
+msgid "Charlotte Sophia"
+msgstr ""
+
+#: elementor/widgets/class-tour-guides-one-elementor-widget.php:164
+msgid "Brooklyn Simmons"
+msgstr ""
+
+#: elementor/widgets/class-tour-guides-one-elementor-widget.php:238
+msgid "Social Media"
+msgstr ""
+
+#: elementor/widgets/class-tour-guides-one-elementor-widget.php:246
+msgid "Card Background"
+msgstr ""
+
+#: elementor/widgets/class-tour-guides-one-elementor-widget.php:266
+#: elementor/widgets/class-tour-guides-three-elementor-widget.php:340
+msgid "Icon Background"
+msgstr ""
+
+#: elementor/widgets/class-tour-guides-one-elementor-widget.php:276
+#: elementor/widgets/class-tour-guides-three-elementor-widget.php:350
+#: elementor/widgets/class-tour-guides-two-elementor-widget.php:377
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:794
+msgid "Icon Color (Hover)"
+msgstr ""
+
+#: elementor/widgets/class-tour-guides-one-elementor-widget.php:286
+#: elementor/widgets/class-tour-guides-three-elementor-widget.php:360
+msgid "Icon Background (Hover)"
+msgstr ""
+
+#: elementor/widgets/class-tour-guides-three-elementor-widget.php:21
+msgid "TX Tour Guides Three"
+msgstr ""
+
+#: elementor/widgets/class-tour-guides-three-elementor-widget.php:62
+msgid "Tour Guides Image"
+msgstr ""
+
+#: elementor/widgets/class-tour-guides-three-elementor-widget.php:165
+#: elementor/widgets/class-tour-guides-two-elementor-widget.php:201
+msgid "Sebastian Mateo"
+msgstr ""
+
+#: elementor/widgets/class-tour-guides-three-elementor-widget.php:168
+#: elementor/widgets/class-tour-guides-two-elementor-widget.php:204
+msgid "Theodore Aiden"
+msgstr ""
+
+#: elementor/widgets/class-tour-guides-three-elementor-widget.php:171
+#: elementor/widgets/class-tour-guides-two-elementor-widget.php:207
+msgid "Lincoln Anthony"
+msgstr ""
+
+#: elementor/widgets/class-tour-guides-three-elementor-widget.php:323
+#: elementor/widgets/class-tour-guides-two-elementor-widget.php:360
+msgid "Social Icon"
+msgstr ""
+
+#: elementor/widgets/class-tour-guides-three-elementor-widget.php:380
+msgid "Icon Background (Card) "
+msgstr ""
+
+#: elementor/widgets/class-tour-guides-two-elementor-widget.php:21
+msgid "TX Tour Guides Two"
+msgstr ""
+
+#: elementor/widgets/class-tour-guides-two-elementor-widget.php:61
+msgid "Show Link"
+msgstr ""
+
+#: elementor/widgets/class-tour-guides-two-elementor-widget.php:102
+msgid "Link Text"
+msgstr ""
+
+#: elementor/widgets/class-tour-guides-two-elementor-widget.php:112
+msgid "Link URL"
+msgstr ""
+
+#: elementor/widgets/class-tour-guides-two-elementor-widget.php:397
+#: elementor/widgets/class-tour-guides-two-elementor-widget.php:435
+msgid "Background (Hover)"
+msgstr ""
+
+#: elementor/widgets/class-tour-guides-two-elementor-widget.php:408
+msgid "Link Text "
+msgstr ""
+
+#: elementor/widgets/class-turio-package-by-destination-elementor-widget.php:21
+msgid "TX Package By Destination"
+msgstr ""
+
+#: elementor/widgets/class-turio-package-by-destination-elementor-widget.php:353
+#: elementor/widgets/class-turio-single-package-elementor-widget.php:296
+msgid "Destination Address"
+msgstr ""
+
+#: elementor/widgets/class-turio-package-by-destination-elementor-widget.php:655
+msgid "New Price Color"
+msgstr ""
+
+#: elementor/widgets/class-turio-package-by-destination-elementor-widget.php:665
+msgid "Old Price Color"
+msgstr ""
+
+#: elementor/widgets/class-turio-single-package-elementor-widget.php:21
+msgid "TX Single Package"
+msgstr ""
+
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:21
+msgid "TX Upcoming Package"
+msgstr ""
+
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:77
+msgid "Enter your heading title"
+msgstr ""
+
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:78
+msgid "Upcoming Best Tours"
+msgstr ""
+
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:87
+msgid "Enter your heading description"
+msgstr ""
+
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:88
+msgid ""
+"Duis rutrum nisl urna maecenas vel libero faucibus nisi vene natis hendrerit "
+"aid lectus suspendissendt."
+msgstr ""
+
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:201
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:823
+msgid "All Offer Button"
+msgstr ""
+
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:210
+msgid "View All Offer"
+msgstr ""
+
+#: elementor/widgets/class-upcoming-tour-package-elementor-widget.php:807
+msgid "Background Color (Hover)"
+msgstr ""
+
+#: elementor/widgets/class-why-we-one-elementor-widget.php:18
+msgid "TX Why We One"
+msgstr ""
+
+#: elementor/widgets/class-why-we-one-elementor-widget.php:34
+#: elementor/widgets/class-why-we-two-elementor-widget.php:34
+msgid "Content Left"
+msgstr ""
+
+#: elementor/widgets/class-why-we-one-elementor-widget.php:40
+#: elementor/widgets/class-why-we-two-elementor-widget.php:40
+msgid "Show Left Content"
+msgstr ""
+
+#: elementor/widgets/class-why-we-one-elementor-widget.php:51
+msgid "Choose Youtube Thumbnail"
+msgstr ""
+
+#: elementor/widgets/class-why-we-one-elementor-widget.php:61
+msgid "Youtube Video URL"
+msgstr ""
+
+#: elementor/widgets/class-why-we-one-elementor-widget.php:72
+msgid "Choose Image One"
+msgstr ""
+
+#: elementor/widgets/class-why-we-one-elementor-widget.php:82
+msgid "Choose Image Two"
+msgstr ""
+
+#: elementor/widgets/class-why-we-one-elementor-widget.php:93
+#: elementor/widgets/class-why-we-two-elementor-widget.php:127
+msgid "Content Right"
+msgstr ""
+
+#: elementor/widgets/class-why-we-one-elementor-widget.php:99
+#: elementor/widgets/class-why-we-two-elementor-widget.php:133
+msgid "Show Right Content"
+msgstr ""
+
+#: elementor/widgets/class-why-we-one-elementor-widget.php:113
+msgid "About Our Company And <span>What We Are</span> Offer."
+msgstr ""
+
+#: elementor/widgets/class-why-we-one-elementor-widget.php:123
+#: elementor/widgets/class-why-we-two-elementor-widget.php:75
+msgid "Type number here"
+msgstr ""
+
+#: elementor/widgets/class-why-we-one-elementor-widget.php:148
+#: elementor/widgets/class-why-we-two-elementor-widget.php:100
+msgid "Who we are items"
+msgstr ""
+
+#: elementor/widgets/class-why-we-one-elementor-widget.php:184
+#: elementor/widgets/class-why-we-two-elementor-widget.php:165
+msgid "Main Title Color"
+msgstr ""
+
+#: elementor/widgets/class-why-we-one-elementor-widget.php:216
+#: elementor/widgets/class-why-we-two-elementor-widget.php:197
+msgid "Item Number"
+msgstr ""
+
+#: elementor/widgets/class-why-we-one-elementor-widget.php:223
+#: elementor/widgets/class-why-we-two-elementor-widget.php:204
+msgid "Number Color"
+msgstr ""
+
+#: elementor/widgets/class-why-we-two-elementor-widget.php:18
+msgid "TX Why We Two"
+msgstr ""
+
+#: elementor/widgets/class-why-we-two-elementor-widget.php:51
+msgid "Show Main Title"
+msgstr ""
+
+#: elementor/widgets/class-why-we-two-elementor-widget.php:65
+msgid "Why Package Book With <span>Turio?</span>"
+msgstr ""
+
+#: inc/class-turio-core-helper-functions.php:193
+msgid "Pages:"
+msgstr ""
+
+#: inc/class-turio-core-helper-functions.php:234
+#, php-format
+msgctxt "post date"
+msgid " %s"
+msgstr ""
+
+#: inc/class-turio-core-helper-functions.php:249
+#, php-format
+msgctxt "post author"
+msgid " %s"
+msgstr ""
+
+#: inc/class-turio-core-helper-functions.php:264
+msgctxt "list item separator"
+msgid " "
+msgstr ""
+
+#: inc/class-turio-core-helper-functions.php:267
+msgid "Tags: "
+msgstr ""
+
+#: inc/class-turio-core-helper-functions.php:278
+msgid "Prev Post"
+msgstr ""
+
+#: inc/class-turio-core-helper-functions.php:279
+msgid "Next Post"
+msgstr ""
+
+#: library/codestar-framework/classes/admin-options.class.php:169
+msgid "Error while saving the changes."
+msgstr ""
+
+#: library/codestar-framework/classes/admin-options.class.php:229
+msgid "Settings successfully imported."
+msgstr ""
+
+#: library/codestar-framework/classes/admin-options.class.php:241
+#: library/codestar-framework/classes/admin-options.class.php:257
+msgid "Default settings restored."
+msgstr ""
+
+#: library/codestar-framework/classes/admin-options.class.php:328
+msgid "Settings saved."
+msgstr ""
+
+#: library/codestar-framework/classes/admin-options.class.php:509
+msgid "You have unsaved changes, save your changes!"
+msgstr ""
+
+#: library/codestar-framework/classes/admin-options.class.php:511
+msgid "show all settings"
+msgstr ""
+
+#: library/codestar-framework/classes/admin-options.class.php:513
+#: library/codestar-framework/fields/icon/icon.php:57
+#: library/codestar-framework/fields/map/map.php:23
+msgid "Search..."
+msgstr ""
+
+#: library/codestar-framework/classes/admin-options.class.php:516
+#: library/codestar-framework/classes/admin-options.class.php:639
+msgid "Save"
+msgstr ""
+
+#: library/codestar-framework/classes/admin-options.class.php:516
+#: library/codestar-framework/classes/admin-options.class.php:639
+msgid "Saving..."
+msgstr ""
+
+#: library/codestar-framework/classes/admin-options.class.php:517
+#: library/codestar-framework/classes/admin-options.class.php:640
+msgid "Reset Section"
+msgstr ""
+
+#: library/codestar-framework/classes/admin-options.class.php:517
+#: library/codestar-framework/classes/admin-options.class.php:640
+msgid "Are you sure to reset this section options?"
+msgstr ""
+
+#: library/codestar-framework/classes/admin-options.class.php:518
+#: library/codestar-framework/classes/admin-options.class.php:641
+msgid "Reset All"
+msgstr ""
+
+#: library/codestar-framework/classes/admin-options.class.php:518
+#: library/codestar-framework/classes/admin-options.class.php:641
+#: library/codestar-framework/classes/comment-options.class.php:201
+#: library/codestar-framework/classes/metabox-options.class.php:278
+#: library/codestar-framework/fields/backup/backup.php:31
+msgid "Reset"
+msgstr ""
+
+#: library/codestar-framework/classes/admin-options.class.php:518
+#: library/codestar-framework/classes/admin-options.class.php:641
+msgid "Are you sure you want to reset all settings to default values?"
+msgstr ""
+
+#: library/codestar-framework/classes/admin-options.class.php:616
+#: library/codestar-framework/classes/comment-options.class.php:184
+#: library/codestar-framework/classes/metabox-options.class.php:261
+#: library/codestar-framework/fields/button_set/button_set.php:56
+#: library/codestar-framework/fields/checkbox/checkbox.php:82
+#: library/codestar-framework/fields/radio/radio.php:75
+#: library/codestar-framework/fields/select/select.php:113
+#: library/codestar-framework/functions/actions.php:41
+msgid "No data available."
+msgstr ""
+
+#: library/codestar-framework/classes/comment-options.class.php:202
+#: library/codestar-framework/classes/metabox-options.class.php:279
+msgid "update post"
+msgstr ""
+
+#: library/codestar-framework/classes/comment-options.class.php:202
+#: library/codestar-framework/classes/metabox-options.class.php:279
+msgid "Cancel"
+msgstr ""
+
+#: library/codestar-framework/classes/setup.class.php:606
+msgid "Are you sure?"
+msgstr ""
+
+#: library/codestar-framework/classes/setup.class.php:607
+#, php-format
+msgid "Please enter %s or more characters"
+msgstr ""
+
+#: library/codestar-framework/classes/setup.class.php:608
+msgid "Searching..."
+msgstr ""
+
+#: library/codestar-framework/classes/setup.class.php:609
+msgid "No results found."
+msgstr ""
+
+#: library/codestar-framework/classes/setup.class.php:710
+msgid "Oops! Not allowed."
+msgstr ""
+
+#: library/codestar-framework/classes/setup.class.php:778
+#: library/codestar-framework/classes/setup.class.php:782
+msgid "Field not found!"
+msgstr ""
+
+#: library/codestar-framework/classes/shortcode-options.class.php:210
+#: library/codestar-framework/fields/group/group.php:23
+msgid "Add New"
+msgstr ""
+
+#: library/codestar-framework/classes/shortcode-options.class.php:247
+#: library/codestar-framework/functions/actions.php:16
+#: library/codestar-framework/functions/actions.php:68
+#: library/codestar-framework/functions/actions.php:106
+#: library/codestar-framework/functions/actions.php:141
+#: library/codestar-framework/functions/actions.php:170
+msgid "Error: Invalid nonce verification."
+msgstr ""
+
+#: library/codestar-framework/fields/background/background.php:36
+#: library/codestar-framework/fields/media/media.php:59
+msgid "Not selected"
+msgstr ""
+
+#: library/codestar-framework/fields/background/background.php:72
+#: library/codestar-framework/fields/date/date.php:31
+#: library/codestar-framework/fields/datetime/datetime.php:36
+#: wp-widgets/class-popular-tour-package-widget.php:78
+msgid "From"
+msgstr ""
+
+#: library/codestar-framework/fields/background/background.php:90
+#: library/codestar-framework/fields/date/date.php:32
+#: library/codestar-framework/fields/datetime/datetime.php:37
+msgid "To"
+msgstr ""
+
+#: library/codestar-framework/fields/background/background.php:108
+msgid "Direction"
+msgstr ""
+
+#: library/codestar-framework/fields/background/background.php:114
+msgid "Gradient Direction"
+msgstr ""
+
+#: library/codestar-framework/fields/background/background.php:115
+msgid "&#8659; top to bottom"
+msgstr ""
+
+#: library/codestar-framework/fields/background/background.php:116
+msgid "&#8658; left to right"
+msgstr ""
+
+#: library/codestar-framework/fields/background/background.php:117
+msgid "&#8664; corner top to right"
+msgstr ""
+
+#: library/codestar-framework/fields/background/background.php:118
+msgid "&#8665; corner top to left"
+msgstr ""
+
+#: library/codestar-framework/fields/background/background.php:161
+msgid "Background Position"
+msgstr ""
+
+#: library/codestar-framework/fields/background/background.php:162
+msgid "Left Top"
+msgstr ""
+
+#: library/codestar-framework/fields/background/background.php:163
+msgid "Left Center"
+msgstr ""
+
+#: library/codestar-framework/fields/background/background.php:164
+msgid "Left Bottom"
+msgstr ""
+
+#: library/codestar-framework/fields/background/background.php:165
+msgid "Center Top"
+msgstr ""
+
+#: library/codestar-framework/fields/background/background.php:166
+msgid "Center Center"
+msgstr ""
+
+#: library/codestar-framework/fields/background/background.php:167
+msgid "Center Bottom"
+msgstr ""
+
+#: library/codestar-framework/fields/background/background.php:168
+msgid "Right Top"
+msgstr ""
+
+#: library/codestar-framework/fields/background/background.php:169
+msgid "Right Center"
+msgstr ""
+
+#: library/codestar-framework/fields/background/background.php:170
+msgid "Right Bottom"
+msgstr ""
+
+#: library/codestar-framework/fields/background/background.php:184
+msgid "Background Repeat"
+msgstr ""
+
+#: library/codestar-framework/fields/background/background.php:185
+msgid "Repeat"
+msgstr ""
+
+#: library/codestar-framework/fields/background/background.php:186
+msgid "No Repeat"
+msgstr ""
+
+#: library/codestar-framework/fields/background/background.php:187
+msgid "Repeat Horizontally"
+msgstr ""
+
+#: library/codestar-framework/fields/background/background.php:188
+msgid "Repeat Vertically"
+msgstr ""
+
+#: library/codestar-framework/fields/background/background.php:202
+msgid "Background Attachment"
+msgstr ""
+
+#: library/codestar-framework/fields/background/background.php:203
+msgid "Scroll"
+msgstr ""
+
+#: library/codestar-framework/fields/background/background.php:204
+msgid "Fixed"
+msgstr ""
+
+#: library/codestar-framework/fields/background/background.php:218
+msgid "Background Size"
+msgstr ""
+
+#: library/codestar-framework/fields/background/background.php:219
+msgid "Cover"
+msgstr ""
+
+#: library/codestar-framework/fields/background/background.php:220
+msgid "Contain"
+msgstr ""
+
+#: library/codestar-framework/fields/background/background.php:221
+msgid "Auto"
+msgstr ""
+
+#: library/codestar-framework/fields/background/background.php:235
+msgid "Background Origin"
+msgstr ""
+
+#: library/codestar-framework/fields/background/background.php:236
+#: library/codestar-framework/fields/background/background.php:254
+msgid "Padding Box"
+msgstr ""
+
+#: library/codestar-framework/fields/background/background.php:237
+#: library/codestar-framework/fields/background/background.php:253
+msgid "Border Box"
+msgstr ""
+
+#: library/codestar-framework/fields/background/background.php:238
+#: library/codestar-framework/fields/background/background.php:255
+msgid "Content Box"
+msgstr ""
+
+#: library/codestar-framework/fields/background/background.php:252
+msgid "Background Clip"
+msgstr ""
+
+#: library/codestar-framework/fields/background/background.php:269
+msgid "Background Blend Mode"
+msgstr ""
+
+#: library/codestar-framework/fields/background/background.php:271
+msgid "Multiply"
+msgstr ""
+
+#: library/codestar-framework/fields/background/background.php:272
+msgid "Screen"
+msgstr ""
+
+#: library/codestar-framework/fields/background/background.php:273
+msgid "Overlay"
+msgstr ""
+
+#: library/codestar-framework/fields/background/background.php:274
+msgid "Darken"
+msgstr ""
+
+#: library/codestar-framework/fields/background/background.php:275
+msgid "Lighten"
+msgstr ""
+
+#: library/codestar-framework/fields/background/background.php:276
+msgid "Color Dodge"
+msgstr ""
+
+#: library/codestar-framework/fields/background/background.php:277
+msgid "Saturation"
+msgstr ""
+
+#: library/codestar-framework/fields/background/background.php:279
+msgid "Luminosity"
+msgstr ""
+
+#: library/codestar-framework/fields/backup/backup.php:26
+msgid "Import"
+msgstr ""
+
+#: library/codestar-framework/fields/backup/backup.php:29
+msgid "Export & Download"
+msgstr ""
+
+#: library/codestar-framework/fields/border/border.php:25
+#: library/codestar-framework/fields/spacing/spacing.php:25
+msgid "top"
+msgstr ""
+
+#: library/codestar-framework/fields/border/border.php:26
+#: library/codestar-framework/fields/spacing/spacing.php:26
+msgid "right"
+msgstr ""
+
+#: library/codestar-framework/fields/border/border.php:27
+#: library/codestar-framework/fields/spacing/spacing.php:27
+msgid "bottom"
+msgstr ""
+
+#: library/codestar-framework/fields/border/border.php:28
+#: library/codestar-framework/fields/spacing/spacing.php:28
+msgid "left"
+msgstr ""
+
+#: library/codestar-framework/fields/border/border.php:29
+#: library/codestar-framework/fields/spacing/spacing.php:29
+msgid "all"
+msgstr ""
+
+#: library/codestar-framework/fields/border/border.php:51
+#: library/codestar-framework/fields/typography/typography.php:214
+msgid "Solid"
+msgstr ""
+
+#: library/codestar-framework/fields/border/border.php:52
+#: library/codestar-framework/fields/typography/typography.php:217
+msgid "Dashed"
+msgstr ""
+
+#: library/codestar-framework/fields/border/border.php:53
+#: library/codestar-framework/fields/typography/typography.php:216
+msgid "Dotted"
+msgstr ""
+
+#: library/codestar-framework/fields/border/border.php:54
+#: library/codestar-framework/fields/typography/typography.php:215
+msgid "Double"
+msgstr ""
+
+#: library/codestar-framework/fields/border/border.php:55
+msgid "Inset"
+msgstr ""
+
+#: library/codestar-framework/fields/border/border.php:56
+msgid "Outset"
+msgstr ""
+
+#: library/codestar-framework/fields/border/border.php:57
+msgid "Groove"
+msgstr ""
+
+#: library/codestar-framework/fields/border/border.php:58
+msgid "ridge"
+msgstr ""
+
+#: library/codestar-framework/fields/border/border.php:59
+#: library/codestar-framework/fields/typography/typography.php:199
+#: library/codestar-framework/fields/typography/typography.php:213
+msgid "None"
+msgstr ""
+
+#: library/codestar-framework/fields/checkbox/checkbox.php:23
+msgid "Check/Uncheck All"
+msgstr ""
+
+#: library/codestar-framework/fields/dimensions/dimensions.php:22
+msgid "width"
+msgstr ""
+
+#: library/codestar-framework/fields/dimensions/dimensions.php:23
+msgid "height"
+msgstr ""
+
+#: library/codestar-framework/fields/gallery/gallery.php:20
+msgid "Add Gallery"
+msgstr ""
+
+#: library/codestar-framework/fields/gallery/gallery.php:21
+msgid "Edit Gallery"
+msgstr ""
+
+#: library/codestar-framework/fields/gallery/gallery.php:22
+msgid "Clear"
+msgstr ""
+
+#: library/codestar-framework/fields/group/group.php:41
+#: library/codestar-framework/fields/repeater/repeater.php:27
+msgid "Error: Field ID conflict."
+msgstr ""
+
+#: library/codestar-framework/fields/group/group.php:52
+#: library/codestar-framework/fields/group/group.php:107
+#: library/codestar-framework/fields/repeater/repeater.php:48
+#: library/codestar-framework/fields/repeater/repeater.php:76
+msgid "Are you sure to delete this item?"
+msgstr ""
+
+#: library/codestar-framework/fields/group/group.php:141
+#: library/codestar-framework/fields/repeater/repeater.php:89
+msgid "You cannot add more."
+msgstr ""
+
+#: library/codestar-framework/fields/group/group.php:142
+#: library/codestar-framework/fields/repeater/repeater.php:90
+msgid "You cannot remove more."
+msgstr ""
+
+#: library/codestar-framework/fields/icon/icon.php:20
+#: library/codestar-framework/fields/icon/icon.php:53
+msgid "Add Icon"
+msgstr ""
+
+#: library/codestar-framework/fields/icon/icon.php:21
+msgid "Remove Icon"
+msgstr ""
+
+#: library/codestar-framework/fields/link/link.php:20
+msgid "Add Link"
+msgstr ""
+
+#: library/codestar-framework/fields/link/link.php:21
+msgid "Edit Link"
+msgstr ""
+
+#: library/codestar-framework/fields/link/link.php:22
+msgid "Remove Link"
+msgstr ""
+
+#: library/codestar-framework/fields/link_color/link_color.php:39
+msgid "Visited"
+msgstr ""
+
+#: library/codestar-framework/fields/link_color/link_color.php:40
+msgid "Focus"
+msgstr ""
+
+#: library/codestar-framework/fields/map/map.php:24
+msgid "Latitude"
+msgstr ""
+
+#: library/codestar-framework/fields/map/map.php:25
+msgid "Longitude"
+msgstr ""
+
+#: library/codestar-framework/fields/media/media.php:25
+#: library/codestar-framework/fields/upload/upload.php:24
+msgid "Upload"
+msgstr ""
+
+#: library/codestar-framework/fields/media/media.php:26
+#: library/codestar-framework/fields/upload/upload.php:25
+msgid "Remove"
+msgstr ""
+
+#: library/codestar-framework/fields/sorter/sorter.php:21
+msgid "Enabled"
+msgstr ""
+
+#: library/codestar-framework/fields/sorter/sorter.php:22
+msgid "Disabled"
+msgstr ""
+
+#: library/codestar-framework/fields/typography/typography.php:96
+msgid "Font Family"
+msgstr ""
+
+#: library/codestar-framework/fields/typography/typography.php:97
+msgid "Select a font"
+msgstr ""
+
+#: library/codestar-framework/fields/typography/typography.php:105
+msgid "Backup Font Family"
+msgstr ""
+
+#: library/codestar-framework/fields/typography/typography.php:130
+msgid "Font Style"
+msgstr ""
+
+#: library/codestar-framework/fields/typography/typography.php:144
+#: library/codestar-framework/fields/typography/typography.php:145
+msgid "Load Extra Styles"
+msgstr ""
+
+#: library/codestar-framework/fields/typography/typography.php:158
+msgid "Subset"
+msgstr ""
+
+#: library/codestar-framework/fields/typography/typography.php:168
+msgid "Text Align"
+msgstr ""
+
+#: library/codestar-framework/fields/typography/typography.php:170
+msgid "Inherit"
+msgstr ""
+
+#: library/codestar-framework/fields/typography/typography.php:174
+msgid "Justify"
+msgstr ""
+
+#: library/codestar-framework/fields/typography/typography.php:175
+msgid "Initial"
+msgstr ""
+
+#: library/codestar-framework/fields/typography/typography.php:184
+msgid "Font Variant"
+msgstr ""
+
+#: library/codestar-framework/fields/typography/typography.php:187
+msgid "Small Caps"
+msgstr ""
+
+#: library/codestar-framework/fields/typography/typography.php:188
+msgid "All Small Caps"
+msgstr ""
+
+#: library/codestar-framework/fields/typography/typography.php:197
+msgid "Text Transform"
+msgstr ""
+
+#: library/codestar-framework/fields/typography/typography.php:200
+msgid "Capitalize"
+msgstr ""
+
+#: library/codestar-framework/fields/typography/typography.php:201
+msgid "Uppercase"
+msgstr ""
+
+#: library/codestar-framework/fields/typography/typography.php:202
+msgid "Lowercase"
+msgstr ""
+
+#: library/codestar-framework/fields/typography/typography.php:211
+msgid "Text Decoration"
+msgstr ""
+
+#: library/codestar-framework/fields/typography/typography.php:218
+msgid "Wavy"
+msgstr ""
+
+#: library/codestar-framework/fields/typography/typography.php:219
+msgid "Overline"
+msgstr ""
+
+#: library/codestar-framework/fields/typography/typography.php:220
+msgid "Line-through"
+msgstr ""
+
+#: library/codestar-framework/fields/typography/typography.php:233
+msgid "Font Size"
+msgstr ""
+
+#: library/codestar-framework/fields/typography/typography.php:245
+msgid "Line Height"
+msgstr ""
+
+#: library/codestar-framework/fields/typography/typography.php:257
+msgid "Letter Spacing"
+msgstr ""
+
+#: library/codestar-framework/fields/typography/typography.php:269
+msgid "Word Spacing"
+msgstr ""
+
+#: library/codestar-framework/fields/typography/typography.php:284
+msgid "Font Color"
+msgstr ""
+
+#: library/codestar-framework/fields/typography/typography.php:295
+msgid "Custom Style"
+msgstr ""
+
+#: library/codestar-framework/fields/typography/typography.php:362
+msgid "Custom Web Fonts"
+msgstr ""
+
+#: library/codestar-framework/fields/typography/typography.php:368
+msgid "Safe Web Fonts"
+msgstr ""
+
+#: library/codestar-framework/fields/typography/typography.php:388
+msgid "Google Web Fonts"
+msgstr ""
+
+#: library/codestar-framework/functions/actions.php:72
+#: library/codestar-framework/functions/actions.php:110
+msgid "Error: Invalid key."
+msgstr ""
+
+#: library/codestar-framework/functions/actions.php:114
+msgid "Error: The response is not a valid JSON response."
+msgstr ""
+
+#: library/codestar-framework/functions/actions.php:174
+msgid "Error: Invalid term ID."
+msgstr ""
+
+#: library/codestar-framework/functions/actions.php:180
+msgid "Error: You do not have permission to do that."
+msgstr ""
+
+#: library/codestar-framework/functions/validate.php:14
+#: library/codestar-framework/functions/validate.php:86
+msgid "Please enter a valid email address."
+msgstr ""
+
+#: library/codestar-framework/functions/validate.php:32
+#: library/codestar-framework/functions/validate.php:106
+msgid "Please enter a valid number."
+msgstr ""
+
+#: library/codestar-framework/functions/validate.php:50
+#: library/codestar-framework/functions/validate.php:126
+msgid "This field is required."
+msgstr ""
+
+#: library/codestar-framework/functions/validate.php:68
+#: library/codestar-framework/functions/validate.php:146
+msgid "Please enter a valid URL."
+msgstr ""
+
+#: wp-widgets/class-category-widget.php:14
+msgid "Turio Category"
+msgstr ""
+
+#: wp-widgets/class-category-widget.php:17
+msgid "Turio Category  Widget"
+msgstr ""
+
+#: wp-widgets/class-category-widget.php:65
+#: wp-widgets/class-contact-details-widget.php:117
+#: wp-widgets/class-payment-gallery-widget.php:100
+#: wp-widgets/class-popular-tour-package-widget.php:119
+#: wp-widgets/class-recent-post-widget.php:74
+#: wp-widgets/class-sidebar-banner-widget.php:97
+#: wp-widgets/class-social-link-widget.php:85
+#: wp-widgets/class-tour-tags-widget.php:66
+msgid "Title:"
+msgstr ""
+
+#: wp-widgets/class-contact-details-widget.php:16
+#: wp-widgets/class-contact-details-widget.php:19
+msgid "Turio Contact Details"
+msgstr ""
+
+#: wp-widgets/class-contact-details-widget.php:121
+msgid "Phone Primary:"
+msgstr ""
+
+#: wp-widgets/class-contact-details-widget.php:125
+msgid "Phone Secondery:"
+msgstr ""
+
+#: wp-widgets/class-contact-details-widget.php:129
+msgid "Email Primary:"
+msgstr ""
+
+#: wp-widgets/class-contact-details-widget.php:133
+msgid "Email Secondery:"
+msgstr ""
+
+#: wp-widgets/class-contact-details-widget.php:137
+msgid "Address One:"
+msgstr ""
+
+#: wp-widgets/class-contact-details-widget.php:142
+msgid "Address Two:"
+msgstr ""
+
+#: wp-widgets/class-gallery-widget.php:16
+#: wp-widgets/class-gallery-widget.php:19
+msgid "Turio Gallery"
+msgstr ""
+
+#: wp-widgets/class-gallery-widget.php:24
+msgid "No images selected"
+msgstr ""
+
+#: wp-widgets/class-gallery-widget.php:25
+msgctxt ""
+"label for button in the gallery widget; should not be longer than ~13 "
+"characters long"
+msgid "Add Images"
+msgstr ""
+
+#: wp-widgets/class-gallery-widget.php:27
+msgctxt ""
+"label for button in the gallery widget; should not be longer than ~13 "
+"characters long"
+msgid "Edit Gallery"
+msgstr ""
+
+#: wp-widgets/class-payment-gallery-widget.php:13
+#: wp-widgets/class-payment-gallery-widget.php:14
+msgid "Turio Payment Gallery"
+msgstr ""
+
+#: wp-widgets/class-payment-gallery-widget.php:48
+#: wp-widgets/class-payment-gallery-widget.php:50
+msgid "Advertisements"
+msgstr ""
+
+#: wp-widgets/class-payment-gallery-widget.php:89
+msgid "Advertisement Block"
+msgstr ""
+
+#: wp-widgets/class-payment-gallery-widget.php:106
+#: wp-widgets/class-sidebar-banner-widget.php:103
+msgid "Image:"
+msgstr ""
+
+#: wp-widgets/class-payment-gallery-widget.php:110
+#: wp-widgets/class-sidebar-banner-widget.php:107
+msgid "Add Image"
+msgstr ""
+
+#: wp-widgets/class-payment-gallery-widget.php:113
+#: wp-widgets/class-sidebar-banner-widget.php:118
+msgid "Target URL:"
+msgstr ""
+
+#: wp-widgets/class-popular-tour-package-widget.php:15
+#: wp-widgets/class-popular-tour-package-widget.php:18
+msgid "Turio Popular Package"
+msgstr ""
+
+#: wp-widgets/class-popular-tour-package-widget.php:94
+msgid "/<span>"
+msgstr ""
+
+#: wp-widgets/class-recent-post-widget.php:16
+#: wp-widgets/class-recent-post-widget.php:19
+msgid "Turio Recent Post"
+msgstr ""
+
+#: wp-widgets/class-sidebar-banner-widget.php:15
+#: wp-widgets/class-sidebar-banner-widget.php:17
+msgid "Turio Sidebar Banner"
+msgstr ""
+
+#: wp-widgets/class-sidebar-banner-widget.php:43
+msgid "sidebar-banner"
+msgstr ""
+
+#: wp-widgets/class-sidebar-banner-widget.php:112
+msgid "button Text:"
+msgstr ""
+
+#: wp-widgets/class-social-link-widget.php:16
+#: wp-widgets/class-social-link-widget.php:19
+msgid "Turio Social Link"
+msgstr ""
+
+#: wp-widgets/class-social-link-widget.php:89
+msgid "Instagram Url:"
+msgstr ""
+
+#: wp-widgets/class-social-link-widget.php:93
+msgid "Facebook Url:"
+msgstr ""
+
+#: wp-widgets/class-social-link-widget.php:98
+msgid "Twitter Url:"
+msgstr ""
+
+#: wp-widgets/class-social-link-widget.php:102
+msgid "Whatsapp Url:"
+msgstr ""
+
+#: wp-widgets/class-social-link-widget.php:106
+msgid "Pinterest Url:"
+msgstr ""
+
+#: wp-widgets/class-tour-tags-widget.php:14
+#: wp-widgets/class-tour-tags-widget.php:17
+msgid "Turio Tour Tags"
+msgstr ""

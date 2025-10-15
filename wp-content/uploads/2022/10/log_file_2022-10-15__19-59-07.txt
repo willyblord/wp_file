@@ -1,0 +1,81 @@
+
+---Downloaded files---
+The import files for: turio were successfully downloaded!
+Initial max execution time = 300
+Files info:
+Site URL = https://www.turio-wp.egenslab.com
+Data file = /home/438111.cloudwaysapps.com/xvugydbybf/public_html/wp-content/uploads/2022/10/demo-content-import-file_2022-10-15__19-59-07.xml
+Widget file = /home/438111.cloudwaysapps.com/xvugydbybf/public_html/wp-content/uploads/2022/10/demo-widgets-import-file_2022-10-15__19-59-07.json
+Customizer file = /home/438111.cloudwaysapps.com/xvugydbybf/public_html/wp-content/uploads/2022/10/demo-customizer-import-file_2022-10-15__19-59-07.dat
+Redux files:
+not defined!
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+---Importing widgets---
+Tour Package Single  : 
+
+Turio Popular Package - Popular Package - Imported
+Turio Tour Tags - All Tags - Imported
+
+Right Sidebar : 
+
+Block - No Title - Imported
+Turio Recent Post - Latest Posts - Imported
+Turio Tour Tags - All Tags - Imported
+Block - No Title - Imported
+
+Single Page : 
+
+Block - No Title - Widget already exists
+Block - No Title - Widget already exists
+
+Footer 1 : 
+
+Block - No Title - Imported
+Block - No Title - Imported
+Block - No Title - Imported
+Block - No Title - Imported
+Turio Social Link - Follow Us On :  - Imported
+
+Footer 2 : 
+
+Navigation Menu - Quick Links - Imported
+
+Footer 3 : 
+
+Navigation Menu - Tour Type - Imported
+
+Footer 4 : 
+
+Turio Contact Details - Contact Us - Imported
+
+
+
+---Importing customizer settings---
+Customizer settings import finished!
+
+---ocdi/after_import---
+
